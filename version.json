@@ -1,68 +1,68 @@
 {
-  "publishedAt": "2026-11-20T15:26:55.105Z",
+  "publishedAt": "2026-12-04T16:07:43.865Z",
   "tv": {
-    "version": "1.3.301",
-    "versionCode": 345,
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.301/dahab-tv-1.3.301.apk",
-    "sha256": "39bc5ecd244e6ac03b74f4b0983dd51998a543906395165c1deff36d5c469a1d",
-    "notes": "Smoother 4K fullscreen playback. Keeps video and controls aligned."
+    "version": "1.3.327",
+    "versionCode": 375,
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.327/dahab-tv-1.3.327.apk",
+    "sha256": "c9fb63604217097afcd40143649c9ed658bc3064c3ea1d3a4b78a1c0cd0ec925",
+    "notes": "The TV app now reopens by itself after an update"
   },
   "pc": {
-    "version": "1.3.301",
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.301/dahab-pc-setup-1.3.301.exe",
-    "sha256": "f321910c820b8239945e172b6d3835791b6665fe6535fa79eb931ce4bbf61618",
-    "notes": "Smoother 4K fullscreen playback. Keeps video and controls aligned."
+    "version": "1.3.327",
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.327/dahab-pc-setup-1.3.327.exe",
+    "sha256": "f3d41f6174e88ee9eb875e5d95755198ab03337889cc838d9bcb46048b788e10",
+    "notes": "The TV app now reopens by itself after an update"
   },
   "history": [
     {
-      "version": "1.3.301",
-      "date": "2026-11-20",
-      "notes": "Smoother 4K fullscreen playback. Keeps video and controls aligned."
+      "version": "1.3.327",
+      "date": "2026-12-04",
+      "notes": "The TV app now reopens by itself after an update"
     },
     {
-      "version": "1.3.300",
-      "date": "2026-11-19",
-      "notes": "Updated the Windows Electron runtime to 45.4.1 and Android media routing to 1.9.0."
+      "version": "1.3.326",
+      "date": "2026-12-04",
+      "notes": "Guide shows every half-hour time again"
     },
     {
-      "version": "1.3.299",
-      "date": "2026-11-18",
-      "notes": "Windows VLC uses Dahab's Direct3D11 scaler for HD+ and Max.\nMax requests driver Super Resolution when supported.\nAndroid VLC hides enhancement its package cannot apply."
+      "version": "1.3.325",
+      "date": "2026-12-04",
+      "notes": "Channels on Home now play when you pick them\nUpdates install by themselves again\nGuide and movie page display fixes"
     },
     {
-      "version": "1.3.298",
-      "date": "2026-11-18",
-      "notes": "Report Android VLC enhancement accurately and preserve hardware decoding."
+      "version": "1.3.324",
+      "date": "2026-12-04",
+      "notes": "Library: new Country filter (Arabic, American, Turkish...)\nTop 10 now refreshes every day\nSearch box no longer covers the menu"
     },
     {
-      "version": "1.3.297",
-      "date": "2026-11-18",
-      "notes": "Android sharpening levels now have distinct strengths."
+      "version": "1.3.323",
+      "date": "2026-12-04",
+      "notes": "Fullscreen, pause and mute on the small preview respond to the mouse again"
     },
     {
-      "version": "1.3.296",
-      "date": "2026-11-18",
-      "notes": "Live channels now prefer a same-language surround audio track when available."
+      "version": "1.3.322",
+      "date": "2026-12-04",
+      "notes": "Picture fills the screen: no black frame unless the channel sends one\nAspect ratio is a one-tap button again"
     },
     {
-      "version": "1.3.295",
-      "date": "2026-11-17",
-      "notes": "VLC can use Windows Super Resolution when supported.\nTV enhancement controls now match each player's actual picture processing.\nPlayback prepares the selected enhancement level before the stream opens."
+      "version": "1.3.321",
+      "date": "2026-12-04",
+      "notes": "Fullscreen on the small preview now fills the screen with the video"
     },
     {
-      "version": "1.3.294",
-      "date": "2026-11-17",
-      "notes": "VLC now selects better HLS/DASH quality automatically.\nVLC Auto keeps original audio; sound processing remains optional.\nStreamer playback respects the 1080p display."
+      "version": "1.3.320",
+      "date": "2026-12-04",
+      "notes": "Mini player Fullscreen button now opens the channel fullscreen"
     },
     {
-      "version": "1.3.293",
-      "date": "2026-11-15",
-      "notes": "More live channels now have EPG data.\nBEIN guide and fallback are more reliable."
+      "version": "1.3.319",
+      "date": "2026-12-04",
+      "notes": "Seamless dubbing engine removed - AI Dubbing uses Microsoft Edge voices"
     },
     {
-      "version": "1.3.292",
-      "date": "2026-11-15",
-      "notes": "Duplicate channel names now share one correctly matched guide entry."
+      "version": "1.3.318",
+      "date": "2026-12-04",
+      "notes": "HY-MT offline translator removed - translation uses Groq and Google"
     }
   ]
 }
