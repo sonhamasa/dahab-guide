@@ -1,19 +1,24 @@
 {
-  "publishedAt": "2026-12-05T05:08:04.657Z",
+  "publishedAt": "2026-12-05T05:31:47.663Z",
   "tv": {
-    "version": "1.3.329",
-    "versionCode": 377,
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.329/dahab-tv-1.3.329.apk",
-    "sha256": "112a7e5c70dcdab751f813e06e233959213b50b55af4a898ff243a2a2f2cc4e6",
-    "notes": "Live TV catalogue: each known channel now has its real name, country and category\nWrong streams removed from cards (German ONE no longer plays Lebanese One)\nGerman channels no longer listed under Georgia; Arabic folders not filed as News"
+    "version": "1.3.330",
+    "versionCode": 378,
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.330/dahab-tv-1.3.330.apk",
+    "sha256": "4097447a00d2549fc3820e2f97be9d4e6ae04d7b43f2cea3017568d586b06bad",
+    "notes": "Live TV: one card per channel (about 700 duplicates merged)\nChannel search ignores accents and finds merged names\nFixed a wrong guide from short channel nicknames"
   },
   "pc": {
-    "version": "1.3.329",
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.329/dahab-pc-setup-1.3.329.exe",
-    "sha256": "9949dac44e3de16dced5809ceeb3bac04d941971abda05e14a9526a28623d171",
-    "notes": "Live TV catalogue: each known channel now has its real name, country and category\nWrong streams removed from cards (German ONE no longer plays Lebanese One)\nGerman channels no longer listed under Georgia; Arabic folders not filed as News"
+    "version": "1.3.330",
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.330/dahab-pc-setup-1.3.330.exe",
+    "sha256": "088ea69c637191def5d648d9c896e4026ca4489b859470f92a9186ead4010324",
+    "notes": "Live TV: one card per channel (about 700 duplicates merged)\nChannel search ignores accents and finds merged names\nFixed a wrong guide from short channel nicknames"
   },
   "history": [
+    {
+      "version": "1.3.330",
+      "date": "2026-12-05",
+      "notes": "Live TV: one card per channel (about 700 duplicates merged)\nChannel search ignores accents and finds merged names\nFixed a wrong guide from short channel nicknames"
+    },
     {
       "version": "1.3.329",
       "date": "2026-12-05",
@@ -58,11 +63,6 @@
       "version": "1.3.321",
       "date": "2026-12-04",
       "notes": "Fullscreen on the small preview now fills the screen with the video"
-    },
-    {
-      "version": "1.3.320",
-      "date": "2026-12-04",
-      "notes": "Mini player Fullscreen button now opens the channel fullscreen"
     }
   ]
 }
