@@ -1,19 +1,24 @@
 {
-  "publishedAt": "2026-12-05T05:31:47.663Z",
+  "publishedAt": "2026-12-05T12:01:47.964Z",
   "tv": {
-    "version": "1.3.330",
-    "versionCode": 378,
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.330/dahab-tv-1.3.330.apk",
-    "sha256": "4097447a00d2549fc3820e2f97be9d4e6ae04d7b43f2cea3017568d586b06bad",
-    "notes": "Live TV: one card per channel (about 700 duplicates merged)\nChannel search ignores accents and finds merged names\nFixed a wrong guide from short channel nicknames"
+    "version": "1.3.331",
+    "versionCode": 379,
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.331/dahab-tv-1.3.331.apk",
+    "sha256": "7f855294feae1274ef1e7f871e5b1615d4ed5b20a1df649313b230e3b91ca9fb",
+    "notes": "Finished an episode? Continue Watching now picks up at the next one."
   },
   "pc": {
-    "version": "1.3.330",
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.330/dahab-pc-setup-1.3.330.exe",
-    "sha256": "088ea69c637191def5d648d9c896e4026ca4489b859470f92a9186ead4010324",
-    "notes": "Live TV: one card per channel (about 700 duplicates merged)\nChannel search ignores accents and finds merged names\nFixed a wrong guide from short channel nicknames"
+    "version": "1.3.331",
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.331/dahab-pc-setup-1.3.331.exe",
+    "sha256": "72f2d1d2c2c3228127e0a81837890a6b8f4427c4f1789e38557abf27466a88f3",
+    "notes": "Finished an episode? Continue Watching now picks up at the next one."
   },
   "history": [
+    {
+      "version": "1.3.331",
+      "date": "2026-12-05",
+      "notes": "Finished an episode? Continue Watching now picks up at the next one."
+    },
     {
       "version": "1.3.330",
       "date": "2026-12-05",
@@ -58,11 +63,6 @@
       "version": "1.3.322",
       "date": "2026-12-04",
       "notes": "Picture fills the screen: no black frame unless the channel sends one\nAspect ratio is a one-tap button again"
-    },
-    {
-      "version": "1.3.321",
-      "date": "2026-12-04",
-      "notes": "Fullscreen on the small preview now fills the screen with the video"
     }
   ]
 }
