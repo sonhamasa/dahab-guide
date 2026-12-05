@@ -1,19 +1,24 @@
 {
-  "publishedAt": "2026-12-05T03:52:41.015Z",
+  "publishedAt": "2026-12-05T05:08:04.657Z",
   "tv": {
-    "version": "1.3.328",
-    "versionCode": 376,
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.328/dahab-tv-1.3.328.apk",
-    "sha256": "31fa90e783336cf0aa5eb00dbd0d161c59b4e04a090078a81cafe5b7bee1020b",
-    "notes": "Search shows one card per channel with the right country, logo and guide\nMany more channels now have a TV guide; Arabic channels no longer filed as Argentina\nWoven 1080i channels (Jordan Sport) are deinterlaced on the TV"
+    "version": "1.3.329",
+    "versionCode": 377,
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.329/dahab-tv-1.3.329.apk",
+    "sha256": "112a7e5c70dcdab751f813e06e233959213b50b55af4a898ff243a2a2f2cc4e6",
+    "notes": "Live TV catalogue: each known channel now has its real name, country and category\nWrong streams removed from cards (German ONE no longer plays Lebanese One)\nGerman channels no longer listed under Georgia; Arabic folders not filed as News"
   },
   "pc": {
-    "version": "1.3.328",
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.328/dahab-pc-setup-1.3.328.exe",
-    "sha256": "446daf342d3565995e443695dc9053873cf191c7cac7502ffec364b008b3361a",
-    "notes": "Search shows one card per channel with the right country, logo and guide\nMany more channels now have a TV guide; Arabic channels no longer filed as Argentina\nWoven 1080i channels (Jordan Sport) are deinterlaced on the TV"
+    "version": "1.3.329",
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.329/dahab-pc-setup-1.3.329.exe",
+    "sha256": "9949dac44e3de16dced5809ceeb3bac04d941971abda05e14a9526a28623d171",
+    "notes": "Live TV catalogue: each known channel now has its real name, country and category\nWrong streams removed from cards (German ONE no longer plays Lebanese One)\nGerman channels no longer listed under Georgia; Arabic folders not filed as News"
   },
   "history": [
+    {
+      "version": "1.3.329",
+      "date": "2026-12-05",
+      "notes": "Live TV catalogue: each known channel now has its real name, country and category\nWrong streams removed from cards (German ONE no longer plays Lebanese One)\nGerman channels no longer listed under Georgia; Arabic folders not filed as News"
+    },
     {
       "version": "1.3.328",
       "date": "2026-12-05",
@@ -58,11 +63,6 @@
       "version": "1.3.320",
       "date": "2026-12-04",
       "notes": "Mini player Fullscreen button now opens the channel fullscreen"
-    },
-    {
-      "version": "1.3.319",
-      "date": "2026-12-04",
-      "notes": "Seamless dubbing engine removed - AI Dubbing uses Microsoft Edge voices"
     }
   ]
 }
