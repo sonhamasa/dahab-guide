@@ -1,19 +1,24 @@
 {
-  "publishedAt": "2026-12-04T16:07:43.865Z",
+  "publishedAt": "2026-12-05T03:52:41.015Z",
   "tv": {
-    "version": "1.3.327",
-    "versionCode": 375,
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.327/dahab-tv-1.3.327.apk",
-    "sha256": "c9fb63604217097afcd40143649c9ed658bc3064c3ea1d3a4b78a1c0cd0ec925",
-    "notes": "The TV app now reopens by itself after an update"
+    "version": "1.3.328",
+    "versionCode": 376,
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.328/dahab-tv-1.3.328.apk",
+    "sha256": "31fa90e783336cf0aa5eb00dbd0d161c59b4e04a090078a81cafe5b7bee1020b",
+    "notes": "Search shows one card per channel with the right country, logo and guide\nMany more channels now have a TV guide; Arabic channels no longer filed as Argentina\nWoven 1080i channels (Jordan Sport) are deinterlaced on the TV"
   },
   "pc": {
-    "version": "1.3.327",
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.327/dahab-pc-setup-1.3.327.exe",
-    "sha256": "f3d41f6174e88ee9eb875e5d95755198ab03337889cc838d9bcb46048b788e10",
-    "notes": "The TV app now reopens by itself after an update"
+    "version": "1.3.328",
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.328/dahab-pc-setup-1.3.328.exe",
+    "sha256": "446daf342d3565995e443695dc9053873cf191c7cac7502ffec364b008b3361a",
+    "notes": "Search shows one card per channel with the right country, logo and guide\nMany more channels now have a TV guide; Arabic channels no longer filed as Argentina\nWoven 1080i channels (Jordan Sport) are deinterlaced on the TV"
   },
   "history": [
+    {
+      "version": "1.3.328",
+      "date": "2026-12-05",
+      "notes": "Search shows one card per channel with the right country, logo and guide\nMany more channels now have a TV guide; Arabic channels no longer filed as Argentina\nWoven 1080i channels (Jordan Sport) are deinterlaced on the TV"
+    },
     {
       "version": "1.3.327",
       "date": "2026-12-04",
@@ -58,11 +63,6 @@
       "version": "1.3.319",
       "date": "2026-12-04",
       "notes": "Seamless dubbing engine removed - AI Dubbing uses Microsoft Edge voices"
-    },
-    {
-      "version": "1.3.318",
-      "date": "2026-12-04",
-      "notes": "HY-MT offline translator removed - translation uses Groq and Google"
     }
   ]
 }
