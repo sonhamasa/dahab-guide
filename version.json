@@ -1,19 +1,24 @@
 {
-  "publishedAt": "2026-12-07T15:43:26.410Z",
+  "publishedAt": "2026-12-07T16:33:57.957Z",
   "tv": {
-    "version": "1.3.345",
-    "versionCode": 393,
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.345/dahab-tv-1.3.345.apk",
-    "sha256": "b988855ba990458748fc6250c536e0c91525ff3bc03c9b045f75a80c7238c448",
-    "notes": "TV: no pause while Movies and Series get ready in the background"
+    "version": "1.3.346",
+    "versionCode": 394,
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.346/dahab-tv-1.3.346.apk",
+    "sha256": "be1b1a590d5752c2566f66bf3740da6dedf2251f554d17c761daeb1c296717d9",
+    "notes": "TV: channel logos load in the background without pausing the app"
   },
   "pc": {
-    "version": "1.3.345",
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.345/dahab-pc-setup-1.3.345.exe",
-    "sha256": "663c62faa66b27a3ce5f0499d8776bf2583a76ae86957dff93fa57b777788ed9",
-    "notes": "TV: no pause while Movies and Series get ready in the background"
+    "version": "1.3.346",
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.346/dahab-pc-setup-1.3.346.exe",
+    "sha256": "9e1ea6d6c3043a88d5b5aed7988a4fadb37a47bd6a0d1811409d473d92c2a3f0",
+    "notes": "TV: channel logos load in the background without pausing the app"
   },
   "history": [
+    {
+      "version": "1.3.346",
+      "date": "2026-12-07",
+      "notes": "TV: channel logos load in the background without pausing the app"
+    },
     {
       "version": "1.3.345",
       "date": "2026-12-07",
@@ -58,11 +63,6 @@
       "version": "1.3.337",
       "date": "2026-12-07",
       "notes": "TV guide recovers when the TV clock was wrong at power-on\nNo more heavy guide downloads that slowed the TV"
-    },
-    {
-      "version": "1.3.336",
-      "date": "2026-12-07",
-      "notes": "Sports: beIN shows its real matches; replays no longer listed as live"
     }
   ]
 }
