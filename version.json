@@ -1,19 +1,24 @@
 {
-  "publishedAt": "2026-12-07T13:08:11.308Z",
+  "publishedAt": "2026-12-07T13:53:39.760Z",
   "tv": {
-    "version": "1.3.340",
-    "versionCode": 388,
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.340/dahab-tv-1.3.340.apk",
-    "sha256": "010d4b6babe4eb25c26aa604182ab7472089f4b8f2c1cffb8bcaacce5924ca6b",
-    "notes": "TV: much less work right after the app starts, so it responds sooner"
+    "version": "1.3.341",
+    "versionCode": 389,
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.341/dahab-tv-1.3.341.apk",
+    "sha256": "8610728e3646d4166c22835bd99a1864c5f1e033ee00e2e2311cdc4ab6e00350",
+    "notes": "TV: smoother first seconds after the app starts"
   },
   "pc": {
-    "version": "1.3.340",
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.340/dahab-pc-setup-1.3.340.exe",
-    "sha256": "5e2cb32d7ab9421b43e6df284eb610e27832dd75db23d5612f36ae7239ec4f34",
-    "notes": "TV: much less work right after the app starts, so it responds sooner"
+    "version": "1.3.341",
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.341/dahab-pc-setup-1.3.341.exe",
+    "sha256": "73f8f5a4c394d7fc2b90420fb7bad61a512221df5d904a8274fd041896a154ec",
+    "notes": "TV: smoother first seconds after the app starts"
   },
   "history": [
+    {
+      "version": "1.3.341",
+      "date": "2026-12-07",
+      "notes": "TV: smoother first seconds after the app starts"
+    },
     {
       "version": "1.3.340",
       "date": "2026-12-07",
@@ -58,11 +63,6 @@
       "version": "1.3.332",
       "date": "2026-12-06",
       "notes": "TV: Sources button works again; pick a stream with the remote\nTV: faster, smoother first minutes after opening the app"
-    },
-    {
-      "version": "1.3.331",
-      "date": "2026-12-05",
-      "notes": "Finished an episode? Continue Watching now picks up at the next one."
     }
   ]
 }
