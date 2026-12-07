@@ -1,19 +1,24 @@
 {
-  "publishedAt": "2026-12-07T12:25:13.883Z",
+  "publishedAt": "2026-12-07T12:54:56.311Z",
   "tv": {
-    "version": "1.3.338",
-    "versionCode": 386,
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.338/dahab-tv-1.3.338.apk",
-    "sha256": "64ef369e48c47bef6839efa80897cb4f0229e41cb0b51fc0d29e776a0c14d363",
-    "notes": "Sports page shows each match once"
+    "version": "1.3.339",
+    "versionCode": 387,
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.339/dahab-tv-1.3.339.apk",
+    "sha256": "3260c20282c24f952066f1ea67a845d1da70d7ec833f4d78a4dfa554310249c0",
+    "notes": "TV: Movies and Series open instantly after the app starts\nSmoother first minute after launch, faster Live TV"
   },
   "pc": {
-    "version": "1.3.338",
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.338/dahab-pc-setup-1.3.338.exe",
-    "sha256": "542f48115f0e63dcd19e27f183fbdab24c929481778d3f67d04d4d48d4d42c12",
-    "notes": "Sports page shows each match once"
+    "version": "1.3.339",
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.339/dahab-pc-setup-1.3.339.exe",
+    "sha256": "254ebf49a84e4c0996f74c5be4cdd476db6e91a9499a097a4873e0c04d78cd63",
+    "notes": "TV: Movies and Series open instantly after the app starts\nSmoother first minute after launch, faster Live TV"
   },
   "history": [
+    {
+      "version": "1.3.339",
+      "date": "2026-12-07",
+      "notes": "TV: Movies and Series open instantly after the app starts\nSmoother first minute after launch, faster Live TV"
+    },
     {
       "version": "1.3.338",
       "date": "2026-12-07",
@@ -58,11 +63,6 @@
       "version": "1.3.330",
       "date": "2026-12-05",
       "notes": "Live TV: one card per channel (about 700 duplicates merged)\nChannel search ignores accents and finds merged names\nFixed a wrong guide from short channel nicknames"
-    },
-    {
-      "version": "1.3.329",
-      "date": "2026-12-05",
-      "notes": "Live TV catalogue: each known channel now has its real name, country and category\nWrong streams removed from cards (German ONE no longer plays Lebanese One)\nGerman channels no longer listed under Georgia; Arabic folders not filed as News"
     }
   ]
 }
