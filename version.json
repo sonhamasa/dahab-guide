@@ -1,19 +1,24 @@
 {
-  "publishedAt": "2026-12-07T12:54:56.311Z",
+  "publishedAt": "2026-12-07T13:08:11.308Z",
   "tv": {
-    "version": "1.3.339",
-    "versionCode": 387,
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.339/dahab-tv-1.3.339.apk",
-    "sha256": "3260c20282c24f952066f1ea67a845d1da70d7ec833f4d78a4dfa554310249c0",
-    "notes": "TV: Movies and Series open instantly after the app starts\nSmoother first minute after launch, faster Live TV"
+    "version": "1.3.340",
+    "versionCode": 388,
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.340/dahab-tv-1.3.340.apk",
+    "sha256": "010d4b6babe4eb25c26aa604182ab7472089f4b8f2c1cffb8bcaacce5924ca6b",
+    "notes": "TV: much less work right after the app starts, so it responds sooner"
   },
   "pc": {
-    "version": "1.3.339",
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.339/dahab-pc-setup-1.3.339.exe",
-    "sha256": "254ebf49a84e4c0996f74c5be4cdd476db6e91a9499a097a4873e0c04d78cd63",
-    "notes": "TV: Movies and Series open instantly after the app starts\nSmoother first minute after launch, faster Live TV"
+    "version": "1.3.340",
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.340/dahab-pc-setup-1.3.340.exe",
+    "sha256": "5e2cb32d7ab9421b43e6df284eb610e27832dd75db23d5612f36ae7239ec4f34",
+    "notes": "TV: much less work right after the app starts, so it responds sooner"
   },
   "history": [
+    {
+      "version": "1.3.340",
+      "date": "2026-12-07",
+      "notes": "TV: much less work right after the app starts, so it responds sooner"
+    },
     {
       "version": "1.3.339",
       "date": "2026-12-07",
@@ -58,11 +63,6 @@
       "version": "1.3.331",
       "date": "2026-12-05",
       "notes": "Finished an episode? Continue Watching now picks up at the next one."
-    },
-    {
-      "version": "1.3.330",
-      "date": "2026-12-05",
-      "notes": "Live TV: one card per channel (about 700 duplicates merged)\nChannel search ignores accents and finds merged names\nFixed a wrong guide from short channel nicknames"
     }
   ]
 }
