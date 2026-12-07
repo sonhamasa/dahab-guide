@@ -1,19 +1,24 @@
 {
-  "publishedAt": "2026-12-07T01:27:57.734Z",
+  "publishedAt": "2026-12-07T12:02:05.500Z",
   "tv": {
-    "version": "1.3.336",
-    "versionCode": 384,
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.336/dahab-tv-1.3.336.apk",
-    "sha256": "32cd7c5dfff1a6b288d38607399f3b926168e0dd4240adbd338911749416fec8",
-    "notes": "Sports: beIN shows its real matches; replays no longer listed as live"
+    "version": "1.3.337",
+    "versionCode": 385,
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.337/dahab-tv-1.3.337.apk",
+    "sha256": "5d3af1b213db30a5ded492327e8dcd295ef01c2353f8c1d940a629741dec8c38",
+    "notes": "TV guide recovers when the TV clock was wrong at power-on\nNo more heavy guide downloads that slowed the TV"
   },
   "pc": {
-    "version": "1.3.336",
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.336/dahab-pc-setup-1.3.336.exe",
-    "sha256": "8cd6846b29f057cee8892cfce4ab335702d0135733292425b8d9163f4f1dbe5c",
-    "notes": "Sports: beIN shows its real matches; replays no longer listed as live"
+    "version": "1.3.337",
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.337/dahab-pc-setup-1.3.337.exe",
+    "sha256": "d7891d06bc0c9a06680ae4a6eb95c593d8f2e8c1ce4ec12f0ecde0eedb3ce575",
+    "notes": "TV guide recovers when the TV clock was wrong at power-on\nNo more heavy guide downloads that slowed the TV"
   },
   "history": [
+    {
+      "version": "1.3.337",
+      "date": "2026-12-07",
+      "notes": "TV guide recovers when the TV clock was wrong at power-on\nNo more heavy guide downloads that slowed the TV"
+    },
     {
       "version": "1.3.336",
       "date": "2026-12-07",
@@ -58,11 +63,6 @@
       "version": "1.3.328",
       "date": "2026-12-05",
       "notes": "Search shows one card per channel with the right country, logo and guide\nMany more channels now have a TV guide; Arabic channels no longer filed as Argentina\nWoven 1080i channels (Jordan Sport) are deinterlaced on the TV"
-    },
-    {
-      "version": "1.3.327",
-      "date": "2026-12-04",
-      "notes": "The TV app now reopens by itself after an update"
     }
   ]
 }
