@@ -1,19 +1,24 @@
 {
-  "publishedAt": "2026-12-08T16:07:51.519Z",
+  "publishedAt": "2026-12-08T16:16:11.973Z",
   "tv": {
-    "version": "1.3.348",
-    "versionCode": 396,
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.348/dahab-tv-1.3.348.apk",
-    "sha256": "1e6667d4731142ac74cebc7028ae73ca878363ee363b48fdcb10deef2bb6d50c",
-    "notes": "TV: channel logos come back when the provider's own logo is unavailable"
+    "version": "1.3.349",
+    "versionCode": 397,
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.349/dahab-tv-1.3.349.apk",
+    "sha256": "2316df4567f287592769f3f913ecca70ad0baa959885b320b0c3841815690b19",
+    "notes": "TV: logos that failed to load at start are retried"
   },
   "pc": {
-    "version": "1.3.348",
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.348/dahab-pc-setup-1.3.348.exe",
-    "sha256": "92e99c56de43b3abc515f99502934676430a812950d18735ca6f06b1b96a3d96",
-    "notes": "TV: channel logos come back when the provider's own logo is unavailable"
+    "version": "1.3.349",
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.349/dahab-pc-setup-1.3.349.exe",
+    "sha256": "c62d729fbf011fdbef22fb7f365a9748b18a6ee5f7bde7bba3f79e6eb433bd25",
+    "notes": "TV: logos that failed to load at start are retried"
   },
   "history": [
+    {
+      "version": "1.3.349",
+      "date": "2026-12-08",
+      "notes": "TV: logos that failed to load at start are retried"
+    },
     {
       "version": "1.3.348",
       "date": "2026-12-08",
@@ -58,11 +63,6 @@
       "version": "1.3.340",
       "date": "2026-12-07",
       "notes": "TV: much less work right after the app starts, so it responds sooner"
-    },
-    {
-      "version": "1.3.339",
-      "date": "2026-12-07",
-      "notes": "TV: Movies and Series open instantly after the app starts\nSmoother first minute after launch, faster Live TV"
     }
   ]
 }
