@@ -1,19 +1,24 @@
 {
-  "publishedAt": "2026-12-09T10:05:27.497Z",
+  "publishedAt": "2026-12-13T16:03:31.544Z",
   "tv": {
-    "version": "1.3.353",
-    "versionCode": 401,
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.353/dahab-tv-1.3.353.apk",
-    "sha256": "9335e2ea72b7446ae85cdb2e312006c88b338006db38973506bdebc781456f82",
-    "notes": "Smart aspect: balanced fit, no black frame, faces keep their shape (mpv + VLC)."
+    "version": "1.3.354",
+    "versionCode": 402,
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.354/dahab-tv-1.3.354.apk",
+    "sha256": "2c81827fb0052a0dc865fe143ed923520ad2516fe41bf7eb449f50593abb6c09",
+    "notes": "Spanish channels now get Spanish subtitles instead of Arabic.\nOn PC, Auto subtitles use the graphics card when one is available."
   },
   "pc": {
-    "version": "1.3.353",
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.353/dahab-pc-setup-1.3.353.exe",
-    "sha256": "ceca3beb5fd0919f115ae35796e5a18bd22a670e3ce72f3c2a3f8bc94aff1bea",
-    "notes": "Smart aspect: balanced fit, no black frame, faces keep their shape (mpv + VLC)."
+    "version": "1.3.354",
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.354/dahab-pc-setup-1.3.354.exe",
+    "sha256": "b726e86f99d43d153390d7d3a7228193daa8fa8f3e60ffe52b15cc61c4557477",
+    "notes": "Spanish channels now get Spanish subtitles instead of Arabic.\nOn PC, Auto subtitles use the graphics card when one is available."
   },
   "history": [
+    {
+      "version": "1.3.354",
+      "date": "2026-12-13",
+      "notes": "Spanish channels now get Spanish subtitles instead of Arabic.\nOn PC, Auto subtitles use the graphics card when one is available."
+    },
     {
       "version": "1.3.353",
       "date": "2026-12-09",
@@ -58,11 +63,6 @@
       "version": "1.3.345",
       "date": "2026-12-07",
       "notes": "TV: no pause while Movies and Series get ready in the background"
-    },
-    {
-      "version": "1.3.344",
-      "date": "2026-12-07",
-      "notes": "TV: smoother first seconds after launch\nSaved series picks reused; playlists load in smaller pieces"
     }
   ]
 }
