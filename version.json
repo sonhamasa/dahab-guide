@@ -1,19 +1,24 @@
 {
-  "publishedAt": "2026-12-14T05:06:13.053Z",
+  "publishedAt": "2026-12-14T12:01:09.163Z",
   "tv": {
-    "version": "1.3.355",
-    "versionCode": 403,
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.355/dahab-tv-1.3.355.apk",
-    "sha256": "963f2f4b92e045e7e2f622f695a7e691f9a1ad15987d426b44acd5e680a5370b",
-    "notes": "AI picture upscaling on PC no longer switches itself off the first time you go fullscreen."
+    "version": "1.3.356",
+    "versionCode": 404,
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.356/dahab-tv-1.3.356.apk",
+    "sha256": "2b89b235a4a1382b7d8341f0b05be447bd5dda5ec39c3fa9541c050dfab641a9",
+    "notes": "Favorites and settings survive the app being closed abruptly.\nThe backup now keeps your last full copy instead of overwriting it."
   },
   "pc": {
-    "version": "1.3.355",
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.355/dahab-pc-setup-1.3.355.exe",
-    "sha256": "b7cc5018fdead2277db2f0dce2590a301022f56c69761b354e6fd5ce9c76c969",
-    "notes": "AI picture upscaling on PC no longer switches itself off the first time you go fullscreen."
+    "version": "1.3.356",
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.356/dahab-pc-setup-1.3.356.exe",
+    "sha256": "fd4eedeed8b48c915a9918bcfd5e945e15ad264aa9c104e9fe0d10b3716ea87d",
+    "notes": "Favorites and settings survive the app being closed abruptly.\nThe backup now keeps your last full copy instead of overwriting it."
   },
   "history": [
+    {
+      "version": "1.3.356",
+      "date": "2026-12-14",
+      "notes": "Favorites and settings survive the app being closed abruptly.\nThe backup now keeps your last full copy instead of overwriting it."
+    },
     {
       "version": "1.3.355",
       "date": "2026-12-14",
@@ -58,11 +63,6 @@
       "version": "1.3.347",
       "date": "2026-12-08",
       "notes": "TV: new guide data loads in the background without pausing the app"
-    },
-    {
-      "version": "1.3.346",
-      "date": "2026-12-07",
-      "notes": "TV: channel logos load in the background without pausing the app"
     }
   ]
 }
