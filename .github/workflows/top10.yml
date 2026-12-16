@@ -1,0 +1,46 @@
+name: Build Top 10
+
+# Weekly Top-10 movies/series from TMDB trending, on GitHub's free public
+# runners. Needs the repository secret TMDB_API_KEY (never in code or logs).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 5 * * 1"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dahab-top10
+  cancel-in-progress: false
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          sparse-checkout: |
+            tools
+            lib
+            package.json
+            .github
+          sparse-checkout-cone-mode: true
+      - uses: actions/setup-node@v7.1.0
+        with:
+          node-version: 22
+      - name: Leak check (source)
+        run: node tools/guide-pipeline/leak-check.js .
+      - name: Build Top 10 from TMDB weekly trending
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: npm run top10:build
+      - name: Leak check (built feed)
+        run: node tools/guide-pipeline/leak-check.js tools/top10-pipeline/out
+      - name: Publish
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run top10:publish

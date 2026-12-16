@@ -5,7 +5,9 @@
   "scripts": {
     "guide:build": "node tools/guide-pipeline/build.js",
     "guide:publish": "node tools/guide-pipeline/publish.js",
-    "leak-check": "node tools/guide-pipeline/leak-check.js"
+    "leak-check": "node tools/guide-pipeline/leak-check.js",
+    "top10:build": "node tools/top10-pipeline/build.js",
+    "top10:publish": "node tools/top10-pipeline/publish.js"
   },
   "dependencies": {
     "sharp": "0.35.6"
