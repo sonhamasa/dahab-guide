@@ -1,0 +1,84 @@
+name: Build TV guide
+
+# Public repository: GitHub-hosted minutes are free, so the guide no longer
+# depends on the owner's PC. Only public guide sources are used; a leak check
+# blocks any playlist, provider login or credential before anything is pushed.
+on:
+  workflow_dispatch:
+  schedule:
+    # Tried every 30 min; the gate below builds only when the live guide is
+    # 5h+ old (scheduled slots are often dropped by GitHub).
+    - cron: "7,37 * * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dahab-guide-build
+  cancel-in-progress: false
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: write
+    steps:
+      - name: Skip when the live guide is still fresh
+        id: fresh
+        if: github.event_name == 'schedule'
+        run: |
+          gen=$(curl -fsSL --max-time 30 "https://sonhamasa.github.io/dahab-guide/guide/v1/manifest.json?t=$(date +%s)" | grep -o '"generatedAt": *"[^"]*"' | head -1 | sed -E 's/.*"([^"]+)"$/\1/') || gen=""
+          skip=false
+          if [ -n "$gen" ]; then
+            age=$(( ($(date -u +%s) - $(date -u -d "$gen" +%s)) / 3600 ))
+            echo "Live guide generated $gen (${age}h ago)"
+            [ "$age" -lt 5 ] && skip=true
+          else
+            echo "Manifest unreadable - building"
+          fi
+          echo "skip=$skip" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v7.0.1
+        if: steps.fresh.outputs.skip != 'true'
+        with:
+          sparse-checkout: |
+            tools
+            lib
+            package.json
+            .github
+          sparse-checkout-cone-mode: true
+      - uses: actions/setup-node@v7.1.0
+        if: steps.fresh.outputs.skip != 'true'
+        with:
+          node-version: 22
+      - name: Leak check (source)
+        if: steps.fresh.outputs.skip != 'true'
+        run: node tools/guide-pipeline/leak-check.js .
+      - run: npm install --no-audit --no-fund
+        if: steps.fresh.outputs.skip != 'true'
+      - name: Check out pinned IPTV-Org EPG scrapers
+        if: steps.fresh.outputs.skip != 'true'
+        uses: actions/checkout@v7.0.1
+        with:
+          repository: iptv-org/epg
+          ref: 6530f23d31a12fca3352f8a1398a67bc8ccca5e6
+          path: tools/guide-pipeline/vendor/iptv-org-epg
+      - name: Install IPTV-Org scrapers
+        if: steps.fresh.outputs.skip != 'true'
+        working-directory: tools/guide-pipeline/vendor/iptv-org-epg
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm run api:load
+      - name: Build guide
+        if: steps.fresh.outputs.skip != 'true'
+        env:
+          NODE_OPTIONS: --max-old-space-size=4096
+        run: npm run guide:build
+      - name: Leak check (built guide)
+        if: steps.fresh.outputs.skip != 'true'
+        run: node tools/guide-pipeline/leak-check.js tools/guide-pipeline/out
+      - name: Publish
+        if: steps.fresh.outputs.skip != 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run guide:publish

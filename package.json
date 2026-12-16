@@ -1,0 +1,13 @@
+{
+  "name": "dahab-guide-pipeline",
+  "private": true,
+  "description": "Builds the public Dahab TV guide from public sources. Contains no playlists or provider data.",
+  "scripts": {
+    "guide:build": "node tools/guide-pipeline/build.js",
+    "guide:publish": "node tools/guide-pipeline/publish.js",
+    "leak-check": "node tools/guide-pipeline/leak-check.js"
+  },
+  "dependencies": {
+    "sharp": "0.35.6"
+  }
+}
