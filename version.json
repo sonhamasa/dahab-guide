@@ -1,19 +1,24 @@
 {
-  "publishedAt": "2026-12-17T13:11:47.425Z",
+  "publishedAt": "2026-12-17T13:28:31.385Z",
   "tv": {
-    "version": "1.3.358",
-    "versionCode": 406,
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.358/dahab-tv-1.3.358.apk",
-    "sha256": "1ac4663e9484f82bfbe7444cffb4577fa36cea300deffc279d2ca0f98ff6a390",
-    "notes": "Dubbing keeps one steady voice instead of switching accents and genders\nNew choice in AI Dubbing: Levantine or formal Arabic voice\nDubbing no longer goes silent on news channels"
+    "version": "1.3.359",
+    "versionCode": 407,
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.359/dahab-tv-1.3.359.apk",
+    "sha256": "4f80743eeb7f0fa70dfe592262ce659010f83981c71adfc83093e326aeeaa950",
+    "notes": "Dubbing no longer says the same sentence two or three times\nShorter pauses between dubbed lines\nBackground sound is lower under the dub voice"
   },
   "pc": {
-    "version": "1.3.358",
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.358/dahab-pc-setup-1.3.358.exe",
-    "sha256": "ad4d00030b59abe1e5baed18fc7b3455a40745ee2620e5293f2dfc99aaef060a",
-    "notes": "Dubbing keeps one steady voice instead of switching accents and genders\nNew choice in AI Dubbing: Levantine or formal Arabic voice\nDubbing no longer goes silent on news channels"
+    "version": "1.3.359",
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.359/dahab-pc-setup-1.3.359.exe",
+    "sha256": "3021e527ebdd1ecf8656f4a0fc523e9a44182b92bf8e800108fd292b58b98100",
+    "notes": "Dubbing no longer says the same sentence two or three times\nShorter pauses between dubbed lines\nBackground sound is lower under the dub voice"
   },
   "history": [
+    {
+      "version": "1.3.359",
+      "date": "2026-12-17",
+      "notes": "Dubbing no longer says the same sentence two or three times\nShorter pauses between dubbed lines\nBackground sound is lower under the dub voice"
+    },
     {
       "version": "1.3.358",
       "date": "2026-12-17",
@@ -58,11 +63,6 @@
       "version": "1.3.350",
       "date": "2026-12-09",
       "notes": "Egypt's ON E no longer lands on Germany's ONE\nChannels moved to another card stop borrowing its guide names"
-    },
-    {
-      "version": "1.3.349",
-      "date": "2026-12-08",
-      "notes": "TV: logos that failed to load at start are retried"
     }
   ]
 }
