@@ -1,944 +1,944 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T22:46:01.364Z",
-  "expiresAt": "2026-12-18T22:46:01.364Z",
+  "generatedAt": "2026-12-17T10:29:44.881Z",
+  "expiresAt": "2026-12-19T10:29:44.881Z",
   "windowHours": 72,
   "shards": {
     "ALJAZEERA1": {
-      "path": "shards/aljazeera1.6ab73a72a3581327.json.gz",
-      "sha256": "6ab73a72a35813271274b59cc35540c454220a23013fe310f6df1c24ab23ec96",
-      "bytes": 5249,
-      "decodedBytes": 32169,
+      "path": "shards/aljazeera1.ff56603c219653ad.json.gz",
+      "sha256": "ff56603c219653add5858cc95374f141364b67470dfade72815ccaf02fee3495",
+      "bytes": 4557,
+      "decodedBytes": 24757,
       "encoding": "gzip",
       "channels": 2,
-      "programs": 171
-    },
-    "AE1": {
-      "path": "shards/ae1.ee256380da081a33.json.gz",
-      "sha256": "ee256380da081a33fe4ea0d46cc47f9f62899bf12cb62b72a3f43f2f878fd472",
-      "bytes": 872881,
-      "decodedBytes": 8083768,
-      "encoding": "gzip",
-      "channels": 308,
-      "programs": 32160
-    },
-    "BEIN1": {
-      "path": "shards/bein1.f599882f8d0fc63c.json.gz",
-      "sha256": "f599882f8d0fc63c096717da660152716e53029ec1ecd7f4b04521a003ca0488",
-      "bytes": 18966,
-      "decodedBytes": 235802,
-      "encoding": "gzip",
-      "channels": 40,
-      "programs": 1918
+      "programs": 135
     },
     "SA2": {
-      "path": "shards/sa2.e01a21d3236d41e2.json.gz",
-      "sha256": "e01a21d3236d41e2840db4bcc8dd069d3360f9c7f14a9929ca7325bb3c97f1b8",
-      "bytes": 58068,
-      "decodedBytes": 477391,
-      "encoding": "gzip",
-      "channels": 19,
-      "programs": 3723
-    },
-    "UK1": {
-      "path": "shards/uk1.a7cc7510e45c7d0e.json.gz",
-      "sha256": "a7cc7510e45c7d0ed9f885df4114a637f61346097d30b172785841ff3d21647e",
-      "bytes": 843849,
-      "decodedBytes": 4929219,
-      "encoding": "gzip",
-      "channels": 374,
-      "programs": 23760
-    },
-    "ID1": {
-      "path": "shards/id1.d2ae3aa6d892ae1c.json.gz",
-      "sha256": "d2ae3aa6d892ae1ced20fb18ae64ba1d49fe24e97744e777aadba02e13a2e402",
-      "bytes": 143441,
-      "decodedBytes": 1113938,
-      "encoding": "gzip",
-      "channels": 134,
-      "programs": 10370
-    },
-    "IN1": {
-      "path": "shards/in1.d396f701bfc57387.json.gz",
-      "sha256": "d396f701bfc57387b9cd20d886a33db2a51141214aa6a33bca9de150aa4324d2",
-      "bytes": 1522531,
-      "decodedBytes": 20514042,
-      "encoding": "gzip",
-      "channels": 699,
-      "programs": 75742
-    },
-    "IN2": {
-      "path": "shards/in2.94e7515bb2b1a63d.json.gz",
-      "sha256": "94e7515bb2b1a63dcde362fde659d157646c2cc979e3041cedde7ffab760f757",
-      "bytes": 2039,
-      "decodedBytes": 7586,
-      "encoding": "gzip",
-      "channels": 8,
-      "programs": 55
-    },
-    "IN4": {
-      "path": "shards/in4.89a1b8d8c008b8bb.json.gz",
-      "sha256": "89a1b8d8c008b8bb9db1508e615b1a3f62cf011017680d1a91bd0c79edf2c1b8",
-      "bytes": 562944,
-      "decodedBytes": 3925772,
-      "encoding": "gzip",
-      "channels": 482,
-      "programs": 18526
-    },
-    "TR3": {
-      "path": "shards/tr3.24264cbad6fd80e3.json.gz",
-      "sha256": "24264cbad6fd80e3a5cdcb74746dcead9a7e6883d98149261fc146d239e35e1d",
-      "bytes": 923916,
-      "decodedBytes": 6710197,
-      "encoding": "gzip",
-      "channels": 235,
-      "programs": 23684
-    },
-    "TR1": {
-      "path": "shards/tr1.4ce824a717cc0036.json.gz",
-      "sha256": "4ce824a717cc00368e4cfe489493b42c14c0ba9a6e4a553e0b7ba43574df5631",
-      "bytes": 112813,
-      "decodedBytes": 833925,
-      "encoding": "gzip",
-      "channels": 129,
-      "programs": 10601
-    },
-    "DE1": {
-      "path": "shards/de1.03b5a6b96b194211.json.gz",
-      "sha256": "03b5a6b96b194211de685061d772060fe9296f3a5b7c933afb1006721ff07d9c",
-      "bytes": 1774344,
-      "decodedBytes": 8043782,
-      "encoding": "gzip",
-      "channels": 245,
-      "programs": 22307
-    },
-    "FR1": {
-      "path": "shards/fr1.e329532c5725f134.json.gz",
-      "sha256": "e329532c5725f134f762dafebba3c352dc5b9026ee62f314c1b430a80d3c8c42",
-      "bytes": 1096841,
-      "decodedBytes": 5352721,
-      "encoding": "gzip",
-      "channels": 400,
-      "programs": 27617
-    },
-    "US2": {
-      "path": "shards/us2.a10b5f43f04b040c.json.gz",
-      "sha256": "a10b5f43f04b040c9f2cde1933fcbf28e77a8e175f8cfee44a728df5f4c1dead",
-      "bytes": 2239530,
-      "decodedBytes": 11767207,
-      "encoding": "gzip",
-      "channels": 766,
-      "programs": 52793
-    },
-    "NL1": {
-      "path": "shards/nl1.779ab66128fdbb83.json.gz",
-      "sha256": "779ab66128fdbb83e45357ffaea583aae7fd2d02fe8a0a3777d6fa4ed32a3e4b",
-      "bytes": 878493,
-      "decodedBytes": 4332537,
-      "encoding": "gzip",
-      "channels": 155,
-      "programs": 18915
-    },
-    "GR1": {
-      "path": "shards/gr1.6be3b673fccf4f41.json.gz",
-      "sha256": "6be3b673fccf4f41d02ec226de119d1a22883b77e35a05c320aee8f58ab6622f",
-      "bytes": 797363,
-      "decodedBytes": 6353004,
-      "encoding": "gzip",
-      "channels": 280,
-      "programs": 16193
-    },
-    "ES1": {
-      "path": "shards/es1.c839c61868cb87da.json.gz",
-      "sha256": "c839c61868cb87dafab231939b33cf892677a02f18dd83ebb202a14ac26979d6",
-      "bytes": 859380,
-      "decodedBytes": 3904051,
-      "encoding": "gzip",
-      "channels": 240,
-      "programs": 15186
-    },
-    "IT1": {
-      "path": "shards/it1.8acb466d7b1930ea.json.gz",
-      "sha256": "8acb466d7b1930ea271ef59f6246ccfc5c40c3ad229c570b4b4e8bfd474f4d8d",
-      "bytes": 610165,
-      "decodedBytes": 2998653,
-      "encoding": "gzip",
-      "channels": 147,
-      "programs": 12287
-    },
-    "PL1": {
-      "path": "shards/pl1.452830a8f4e860b8.json.gz",
-      "sha256": "452830a8f4e860b8c3660cef6e31bf4ed2d912c41bfc58b4c06cd575e7edce64",
-      "bytes": 3146697,
-      "decodedBytes": 17175785,
-      "encoding": "gzip",
-      "channels": 502,
-      "programs": 62136
-    },
-    "CZ1": {
-      "path": "shards/cz1.20b4443bb25c7c73.json.gz",
-      "sha256": "20b4443bb25c7c738f559cee3791047525e7e9df4c6269e2a44fd67fd12b24b1",
-      "bytes": 4306140,
-      "decodedBytes": 21787047,
-      "encoding": "gzip",
-      "channels": 751,
-      "programs": 82347
-    },
-    "SK1": {
-      "path": "shards/sk1.18ae5026c91baafa.json.gz",
-      "sha256": "18ae5026c91baafa3668f62689b7d2c65827d049f53995d3a9c98409c98163d2",
-      "bytes": 905329,
-      "decodedBytes": 4319038,
-      "encoding": "gzip",
-      "channels": 158,
-      "programs": 14817
-    },
-    "HU1": {
-      "path": "shards/hu1.b2811371589c9539.json.gz",
-      "sha256": "b2811371589c95399acc75616e9a775b6a54da8607ebf2adf47d26c0d5b5229c",
-      "bytes": 1044984,
-      "decodedBytes": 5622280,
-      "encoding": "gzip",
-      "channels": 163,
-      "programs": 18874
-    },
-    "BA1": {
-      "path": "shards/ba1.4827a571f2f4d2e7.json.gz",
-      "sha256": "4827a571f2f4d2e79e9a3816b9307c5c1c282c438459f306d8c8c1900cf05c21",
-      "bytes": 1244889,
-      "decodedBytes": 9935217,
-      "encoding": "gzip",
-      "channels": 225,
-      "programs": 22472
-    },
-    "BG1": {
-      "path": "shards/bg1.8a332db0a29d3f7c.json.gz",
-      "sha256": "8a332db0a29d3f7c8b3fff719b5f0a82bb58249b53e61022c921bd1419a36126",
-      "bytes": 191719,
-      "decodedBytes": 1404133,
-      "encoding": "gzip",
-      "channels": 69,
-      "programs": 5728
-    },
-    "RS1": {
-      "path": "shards/rs1.8930bedf09d9f3af.json.gz",
-      "sha256": "8930bedf09d9f3af04f17c2124fbf24cfa14ec51b4110d36a1d24ac9f36a4a10",
-      "bytes": 2159760,
-      "decodedBytes": 14033585,
-      "encoding": "gzip",
-      "channels": 611,
-      "programs": 47338
-    },
-    "HR1": {
-      "path": "shards/hr1.4ea0dacb23e1f54d.json.gz",
-      "sha256": "4ea0dacb23e1f54d3eb187fa52f48ef8f33c671eb8a81e06846fd078460efa59",
-      "bytes": 604192,
-      "decodedBytes": 2990785,
-      "encoding": "gzip",
-      "channels": 189,
-      "programs": 14239
-    },
-    "ZA1": {
-      "path": "shards/za1.afa3624a5b9dca7a.json.gz",
-      "sha256": "afa3624a5b9dca7ad7231062274237bb4d61a977189ac218e46d261a55f4f560",
-      "bytes": 412707,
-      "decodedBytes": 1914771,
-      "encoding": "gzip",
-      "channels": 125,
-      "programs": 8440
-    },
-    "AL1": {
-      "path": "shards/al1.f5564bc8b7f9ca66.json.gz",
-      "sha256": "f5564bc8b7f9ca6621389805b864040b6a698b4e0610bb5b92cd7d5c4cbf47f0",
-      "bytes": 281599,
-      "decodedBytes": 1577398,
-      "encoding": "gzip",
-      "channels": 172,
-      "programs": 8844
-    },
-    "IL1": {
-      "path": "shards/il1.6040c747b9b8ab71.json.gz",
-      "sha256": "6040c747b9b8ab71bf1672cf1b1fcb80e9360b6ff6659229d3e3e2ef8500b6e2",
-      "bytes": 393071,
-      "decodedBytes": 2492516,
-      "encoding": "gzip",
-      "channels": 106,
-      "programs": 8287
-    },
-    "SG1": {
-      "path": "shards/sg1.56119445a166c448.json.gz",
-      "sha256": "56119445a166c4480ceecfc26ca7c5ceb8d14ae1d3f83901f4827388b74bfdf2",
-      "bytes": 463415,
-      "decodedBytes": 2687906,
-      "encoding": "gzip",
-      "channels": 130,
-      "programs": 11332
-    },
-    "MY1": {
-      "path": "shards/my1.0694bb6b51deaf16.json.gz",
-      "sha256": "0694bb6b51deaf16b44868fcfcb55967f355e36a29cfd300ec8c9fc5d11fa7c8",
-      "bytes": 310253,
-      "decodedBytes": 1945113,
-      "encoding": "gzip",
-      "channels": 130,
-      "programs": 9401
-    },
-    "CH1": {
-      "path": "shards/ch1.d186675393c1e17f.json.gz",
-      "sha256": "d186675393c1e17fbe6f527b94ee3b86d1e4ca263289cb6d3485c1eb37845ab4",
-      "bytes": 2413742,
-      "decodedBytes": 11807085,
-      "encoding": "gzip",
-      "channels": 725,
-      "programs": 52018
-    },
-    "IE1": {
-      "path": "shards/ie1.4d3c3cdc213cc586.json.gz",
-      "sha256": "4d3c3cdc213cc586e17ec644d2d43e83a817bd8ba617b0b0f1d37c045d89d02e",
-      "bytes": 835977,
-      "decodedBytes": 3519487,
-      "encoding": "gzip",
-      "channels": 155,
-      "programs": 14319
-    },
-    "AU1": {
-      "path": "shards/au1.1676b50e75662483.json.gz",
-      "sha256": "1676b50e75662483732afbe95153706903c4f510c762b201c3d750a50da3593b",
-      "bytes": 1524771,
-      "decodedBytes": 6556471,
-      "encoding": "gzip",
-      "channels": 279,
-      "programs": 30305
-    },
-    "CO1": {
-      "path": "shards/co1.4c94d749b27b0c29.json.gz",
-      "sha256": "4c94d749b27b0c2921946f7b8f1374ad6b1d1475682b575b27ab447831a1b470",
-      "bytes": 313837,
-      "decodedBytes": 1613775,
-      "encoding": "gzip",
-      "channels": 83,
-      "programs": 6881
-    },
-    "BR2": {
-      "path": "shards/br2.d376a80c06223523.json.gz",
-      "sha256": "d376a80c06223523d2bd1243c5c2a8f60778cc2dabaf1fcf744eeb7e186aae12",
-      "bytes": 89194,
-      "decodedBytes": 626159,
-      "encoding": "gzip",
-      "channels": 92,
-      "programs": 7030
-    },
-    "NZ1": {
-      "path": "shards/nz1.8565335fcabe6b4c.json.gz",
-      "sha256": "8565335fcabe6b4c7c65099c5d6a39f2db82d6130ea49d35260c013aa53e98af",
-      "bytes": 269880,
-      "decodedBytes": 1459611,
-      "encoding": "gzip",
-      "channels": 74,
-      "programs": 6609
-    },
-    "PLEX1": {
-      "path": "shards/plex1.06d53cb676018232.json.gz",
-      "sha256": "06d53cb676018232ffd3bdc83052710e36acbe2bc3cbc5cbaf924d7096a28729",
-      "bytes": 2666918,
-      "decodedBytes": 12826607,
-      "encoding": "gzip",
-      "channels": 703,
-      "programs": 64136
-    },
-    "AT1": {
-      "path": "shards/at1.7c4ad6ae21bf593c.json.gz",
-      "sha256": "7c4ad6ae21bf593c7812cf6d31703227b04efa859f5d713625828a2e5cab4241",
-      "bytes": 1171002,
-      "decodedBytes": 5368835,
-      "encoding": "gzip",
-      "channels": 136,
-      "programs": 11746
-    },
-    "RAKUTEN1": {
-      "path": "shards/rakuten1.996b8792a4d4474f.json.gz",
-      "sha256": "996b8792a4d4474f6577c4050b3f6f7ab9081f9dab9dd1bb687451fa58848ffb",
-      "bytes": 2101625,
-      "decodedBytes": 11317098,
-      "encoding": "gzip",
-      "channels": 519,
-      "programs": 39567
-    },
-    "SE1": {
-      "path": "shards/se1.b591b32ec9d71652.json.gz",
-      "sha256": "b591b32ec9d71652a5895b15d17be115206aea1e69a9db76b5ea9fc195465f39",
-      "bytes": 596478,
-      "decodedBytes": 2581864,
-      "encoding": "gzip",
-      "channels": 123,
-      "programs": 11139
-    },
-    "NO1": {
-      "path": "shards/no1.62bdf2737acee1f3.json.gz",
-      "sha256": "62bdf2737acee1f34ce655751feff094ce4f19fe8cef3dfe4179554e37905099",
-      "bytes": 428769,
-      "decodedBytes": 3118949,
-      "encoding": "gzip",
-      "channels": 122,
-      "programs": 11011
-    },
-    "CA2": {
-      "path": "shards/ca2.96a7d63f1669ddaa.json.gz",
-      "sha256": "96a7d63f1669ddaa2e6cd6307263f7524a6641b79a9474bab4be04c79edbd1e3",
-      "bytes": 2323783,
-      "decodedBytes": 11496864,
-      "encoding": "gzip",
-      "channels": 659,
-      "programs": 52502
-    },
-    "DK1": {
-      "path": "shards/dk1.bc6a59ddaf6e48dc.json.gz",
-      "sha256": "bc6a59ddaf6e48dca4a9282d290822b9f3b1a4fdf1953d525314a8e7340a04ee",
-      "bytes": 860112,
-      "decodedBytes": 3900142,
-      "encoding": "gzip",
-      "channels": 146,
-      "programs": 11064
-    },
-    "FI1": {
-      "path": "shards/fi1.d818a1a935c2bb1e.json.gz",
-      "sha256": "d818a1a935c2bb1e48a3d7327ce68a130ed0d23d351503b316400bfcfc33767e",
-      "bytes": 584693,
-      "decodedBytes": 2417535,
-      "encoding": "gzip",
-      "channels": 98,
-      "programs": 8737
-    },
-    "BE2": {
-      "path": "shards/be2.bea8ffe317b740b7.json.gz",
-      "sha256": "bea8ffe317b740b7d8e2cccb42964d83761ca82d04ebb0c4d564e4ef47c31130",
-      "bytes": 2306960,
-      "decodedBytes": 11863348,
-      "encoding": "gzip",
-      "channels": 535,
-      "programs": 43363
-    },
-    "PT1": {
-      "path": "shards/pt1.bb8177a23de6acc2.json.gz",
-      "sha256": "bb8177a23de6acc284e09a25220290da64d324ec5818e069a77ea6f66713cf6c",
-      "bytes": 588988,
-      "decodedBytes": 2937931,
-      "encoding": "gzip",
-      "channels": 166,
-      "programs": 12014
-    },
-    "IPTVEPG_RU": {
-      "path": "shards/iptvepg_ru.447f5f685dfcaa4e.json.gz",
-      "sha256": "447f5f685dfcaa4e0abd98de8d43a54dde80314e25e55a5475332df65e986e14",
-      "bytes": 1161951,
-      "decodedBytes": 11423065,
-      "encoding": "gzip",
-      "channels": 190,
-      "programs": 21960
-    },
-    "IPTVEPG_ES": {
-      "path": "shards/iptvepg_es.a563c5c898f8c11c.json.gz",
-      "sha256": "a563c5c898f8c11c36ec81a9298aaa2805d146c11d2109dc168720d481c0a28c",
-      "bytes": 1076936,
-      "decodedBytes": 5774944,
-      "encoding": "gzip",
-      "channels": 269,
-      "programs": 18355
-    },
-    "IPTVEPG_FR": {
-      "path": "shards/iptvepg_fr.bcfee8064224d748.json.gz",
-      "sha256": "bcfee8064224d748bc5244cde749b5049c4e4f3ace08528fe70a6fe0b97b93af",
-      "bytes": 1429229,
-      "decodedBytes": 6722079,
-      "encoding": "gzip",
-      "channels": 377,
-      "programs": 33836
-    },
-    "USL_WC": {
-      "path": "shards/usl_wc.397d612f3b4937fc.json.gz",
-      "sha256": "397d612f3b4937fcc90cf550f965563abd8d39f7ede045a3e2314fee0afa99ed",
-      "bytes": 259921,
-      "decodedBytes": 1251246,
-      "encoding": "gzip",
-      "channels": 67,
-      "programs": 5941
-    },
-    "USL_WG": {
-      "path": "shards/usl_wg.ed21637f25455ec5.json.gz",
-      "sha256": "ed21637f25455ec51a8402b2e949cf823eede54de5bc0905e4a906e0b8957988",
-      "bytes": 202341,
-      "decodedBytes": 942340,
-      "encoding": "gzip",
-      "channels": 55,
-      "programs": 4581
-    },
-    "USL_WS": {
-      "path": "shards/usl_ws.e19a03a96706df32.json.gz",
-      "sha256": "e19a03a96706df324dbfd5ac6e4c9650f1364c537520647cd5c17217b7258b86",
-      "bytes": 274762,
-      "decodedBytes": 1266586,
-      "encoding": "gzip",
-      "channels": 68,
-      "programs": 5872
-    },
-    "USL_WB": {
-      "path": "shards/usl_wb.6e3c6cb33dc1e535.json.gz",
-      "sha256": "6e3c6cb33dc1e5359af0a75fadcb7ddf52f10e4b699ff5aba1775d76a2d93131",
-      "bytes": 304391,
-      "decodedBytes": 1368881,
-      "encoding": "gzip",
-      "channels": 75,
-      "programs": 6310
-    },
-    "USL_WD": {
-      "path": "shards/usl_wd.32475e48ea862b02.json.gz",
-      "sha256": "32475e48ea862b023494d6a8f599f1df343a6b953a7a953ebb6ba0b21b1ead1a",
-      "bytes": 269074,
-      "decodedBytes": 1387651,
-      "encoding": "gzip",
-      "channels": 72,
-      "programs": 6273
-    },
-    "USL_WT": {
-      "path": "shards/usl_wt.6c5bd5efabbe31d8.json.gz",
-      "sha256": "6c5bd5efabbe31d847efa47a14db16402b85226f9068d1fc0ce9ed2162971b09",
-      "bytes": 384865,
-      "decodedBytes": 1869551,
-      "encoding": "gzip",
-      "channels": 102,
-      "programs": 8696
-    },
-    "USL_WW": {
-      "path": "shards/usl_ww.f6daa3bccfae73c4.json.gz",
-      "sha256": "f6daa3bccfae73c48a2c7c2ff18e5efa74117925248c47e8097b7e7432386597",
-      "bytes": 164687,
-      "decodedBytes": 810808,
-      "encoding": "gzip",
-      "channels": 45,
-      "programs": 3696
-    },
-    "USL_WI": {
-      "path": "shards/usl_wi.1341efca8d12e8c5.json.gz",
-      "sha256": "1341efca8d12e8c5b925f3b4f1cacfe47f751c6f34262e8d628552fc347bfb69",
-      "bytes": 183876,
-      "decodedBytes": 834666,
-      "encoding": "gzip",
-      "channels": 49,
-      "programs": 3946
-    },
-    "USL_WZ": {
-      "path": "shards/usl_wz.2b3697c58e049a5a.json.gz",
-      "sha256": "2b3697c58e049a5a22a45362c90890cb9080934025291ab5d77862f8d5675d87",
-      "bytes": 79417,
-      "decodedBytes": 351197,
-      "encoding": "gzip",
-      "channels": 21,
-      "programs": 1658
-    },
-    "USL_WF": {
-      "path": "shards/usl_wf.b87622879c02c9e0.json.gz",
-      "sha256": "b87622879c02c9e048a2995ab24c2b86644bfa44ce0c2952a9c3ff4ae122e2eb",
-      "bytes": 240628,
-      "decodedBytes": 1155979,
-      "encoding": "gzip",
-      "channels": 62,
-      "programs": 5278
-    },
-    "USL_WX": {
-      "path": "shards/usl_wx.b4d228060cdf22c5.json.gz",
-      "sha256": "b4d228060cdf22c5036896e9de4d73998d626a2f1f433759a41ea800e60b02f6",
-      "bytes": 120704,
-      "decodedBytes": 539730,
-      "encoding": "gzip",
-      "channels": 29,
-      "programs": 2431
-    },
-    "USL_WR": {
-      "path": "shards/usl_wr.b5a412036c632e9c.json.gz",
-      "sha256": "b5a412036c632e9c39bf82a1c92fe01edf3890d9859a50746d8969627ed2f6a0",
-      "bytes": 182508,
-      "decodedBytes": 906087,
-      "encoding": "gzip",
-      "channels": 49,
-      "programs": 3993
-    },
-    "USL_WL": {
-      "path": "shards/usl_wl.eb53acd17b8409e5.json.gz",
-      "sha256": "eb53acd17b8409e5687283b5cb8c043358bffb6bfae3ad981f1a42ce3e5b0172",
-      "bytes": 234828,
-      "decodedBytes": 1086375,
-      "encoding": "gzip",
-      "channels": 61,
-      "programs": 5258
-    },
-    "USL_X": {
-      "path": "shards/usl_x.633a6e20f0ab1c82.json.gz",
-      "sha256": "633a6e20f0ab1c828572b7465d3c6e464c95880079076ba201d2f364ead19c80",
-      "bytes": 5828206,
-      "decodedBytes": 29247661,
-      "encoding": "gzip",
-      "channels": 1682,
-      "programs": 142686
-    },
-    "USL_WA": {
-      "path": "shards/usl_wa.010b1636c831cd9e.json.gz",
-      "sha256": "010b1636c831cd9ef46bb96c52886a5c6a4b6291e20ada654602449de3f51a4f",
-      "bytes": 202136,
-      "decodedBytes": 1012831,
-      "encoding": "gzip",
-      "channels": 60,
-      "programs": 4988
-    },
-    "USL_WY": {
-      "path": "shards/usl_wy.7019eca56f9ac80a.json.gz",
-      "sha256": "7019eca56f9ac80a800f887098b497b13298c156b556e928820e10611ad662f7",
-      "bytes": 125026,
-      "decodedBytes": 616845,
-      "encoding": "gzip",
-      "channels": 31,
-      "programs": 2745
-    },
-    "USL_WU": {
-      "path": "shards/usl_wu.e54065407211da4b.json.gz",
-      "sha256": "e54065407211da4bd384736a277fed541888a79da8c96f5d6572c6253f811568",
-      "bytes": 223683,
-      "decodedBytes": 1093588,
-      "encoding": "gzip",
-      "channels": 60,
-      "programs": 5088
-    },
-    "USL_WH": {
-      "path": "shards/usl_wh.2ca623b08b449d1f.json.gz",
-      "sha256": "2ca623b08b449d1f46d5437268ba3c0cb0b14be459b1d7b70b4ba0c14dbb7dd2",
-      "bytes": 224751,
-      "decodedBytes": 1067138,
-      "encoding": "gzip",
-      "channels": 59,
-      "programs": 5089
-    },
-    "USL_WV": {
-      "path": "shards/usl_wv.24f09c9e863a595b.json.gz",
-      "sha256": "24f09c9e863a595b841ca1e6b3a53e6a04af9e406659a63bda7f952d0ee91937",
-      "bytes": 196080,
-      "decodedBytes": 915496,
-      "encoding": "gzip",
-      "channels": 50,
-      "programs": 4286
-    },
-    "USL_WP": {
-      "path": "shards/usl_wp.8bac3c81a1fb6511.json.gz",
-      "sha256": "8bac3c81a1fb6511c999214c333e2e974c13728174000473d701c8fd69e2fa4e",
-      "bytes": 287274,
-      "decodedBytes": 1285959,
-      "encoding": "gzip",
-      "channels": 73,
-      "programs": 6119
-    },
-    "USL_WO": {
-      "path": "shards/usl_wo.d762efdfb57f4f17.json.gz",
-      "sha256": "d762efdfb57f4f179e40bf2be315be3e109bce1194c61e619a6a684d0f1ec20b",
-      "bytes": 148465,
-      "decodedBytes": 742160,
-      "encoding": "gzip",
-      "channels": 45,
-      "programs": 3428
-    },
-    "USL_WN": {
-      "path": "shards/usl_wn.d27be63538a73ec5.json.gz",
-      "sha256": "d27be63538a73ec58edbe9021f75c9a1a98f3048209cdfdf5d58efb01f98c3e7",
-      "bytes": 252324,
-      "decodedBytes": 1192401,
-      "encoding": "gzip",
-      "channels": 66,
-      "programs": 5765
-    },
-    "USL_WM": {
-      "path": "shards/usl_wm.5e8add23c83e76aa.json.gz",
-      "sha256": "5e8add23c83e76aaf5dcd52f70732423a6ec8a2544d55c71af99bbd09ad7e334",
-      "bytes": 258809,
-      "decodedBytes": 1269346,
-      "encoding": "gzip",
-      "channels": 71,
-      "programs": 6223
-    },
-    "USL_WJ": {
-      "path": "shards/usl_wj.95f4a0d06c891e04.json.gz",
-      "sha256": "95f4a0d06c891e046ba80dedadd33e17e005ab59009cd4b2ac44d5024da9d309",
-      "bytes": 162128,
-      "decodedBytes": 767960,
-      "encoding": "gzip",
-      "channels": 46,
-      "programs": 4031
-    },
-    "USL_WE": {
-      "path": "shards/usl_we.679177f99e9fe4e9.json.gz",
-      "sha256": "679177f99e9fe4e9f56c91b4701260bc5b0ecfdbb59db7ac6a873cf5dee3d476",
-      "bytes": 173145,
-      "decodedBytes": 850839,
-      "encoding": "gzip",
-      "channels": 53,
-      "programs": 4027
-    },
-    "USL_WQ": {
-      "path": "shards/usl_wq.d6f2a785e07c8590.json.gz",
-      "sha256": "d6f2a785e07c8590c18550257d10495bb7cb8ade02841b31ec4d1104b8731652",
-      "bytes": 88870,
-      "decodedBytes": 413589,
-      "encoding": "gzip",
-      "channels": 25,
-      "programs": 1727
-    },
-    "USL_WK": {
-      "path": "shards/usl_wk.7d963e1b3b6c32a8.json.gz",
-      "sha256": "7d963e1b3b6c32a86b4799fd8fb08bf4e04df8eb14af77380bacb8c538ec4fc6",
-      "bytes": 185687,
-      "decodedBytes": 894965,
-      "encoding": "gzip",
-      "channels": 50,
-      "programs": 4314
-    },
-    "USL_KP": {
-      "path": "shards/usl_kp.0c28d87dfbc40b56.json.gz",
-      "sha256": "0c28d87dfbc40b565786829e0b3b1c3563edaefc30ad1a7df1095a19645a4f5d",
-      "bytes": 298429,
-      "decodedBytes": 1282571,
-      "encoding": "gzip",
-      "channels": 70,
-      "programs": 5885
-    },
-    "USL_KV": {
-      "path": "shards/usl_kv.356651c82421baf9.json.gz",
-      "sha256": "356651c82421baf98486edb5aa5ddb1b71bd9b15212d7d9c097990134a785997",
-      "bytes": 157621,
-      "decodedBytes": 768180,
-      "encoding": "gzip",
-      "channels": 48,
-      "programs": 3460
-    },
-    "USL_KA": {
-      "path": "shards/usl_ka.bda98136ca94e612.json.gz",
-      "sha256": "bda98136ca94e612411869edc746382162436e8fd6ce8f2944b8b069d4d9588d",
-      "bytes": 301222,
-      "decodedBytes": 1381655,
-      "encoding": "gzip",
-      "channels": 75,
-      "programs": 6414
-    },
-    "USL_KF": {
-      "path": "shards/usl_kf.ab786e0033716f1b.json.gz",
-      "sha256": "ab786e0033716f1b405081c9ce727d1e6379b1306555eccdf0679e9f7701555b",
-      "bytes": 201708,
-      "decodedBytes": 986941,
-      "encoding": "gzip",
-      "channels": 58,
-      "programs": 4638
-    },
-    "USL_KB": {
-      "path": "shards/usl_kb.4e070fb00ac2bdab.json.gz",
-      "sha256": "4e070fb00ac2bdab666c23004f40c984ab834dde121cd3c617c51a67a085f1e0",
-      "bytes": 184006,
-      "decodedBytes": 887058,
-      "encoding": "gzip",
-      "channels": 57,
-      "programs": 4346
-    },
-    "USL_KT": {
-      "path": "shards/usl_kt.ba17cb37cd1c6994.json.gz",
-      "sha256": "ba17cb37cd1c699468d22e2c2f6848ed4cdafbbae686684da50d95c03a158647",
-      "bytes": 420847,
-      "decodedBytes": 2055812,
-      "encoding": "gzip",
-      "channels": 114,
-      "programs": 9241
-    },
-    "USL_KE": {
-      "path": "shards/usl_ke.54be50be77793be8.json.gz",
-      "sha256": "54be50be77793be889b548cb6c2b77943190b3ea2890cb45738eaccd480d10ca",
-      "bytes": 192352,
-      "decodedBytes": 881918,
-      "encoding": "gzip",
-      "channels": 52,
-      "programs": 4216
-    },
-    "USL_KN": {
-      "path": "shards/usl_kn.f42fe6e87c2836ca.json.gz",
-      "sha256": "f42fe6e87c2836ca9185a4ba71dc3eae6df9927d71d3dd6ae897067b6cafa288",
-      "bytes": 169886,
-      "decodedBytes": 805502,
-      "encoding": "gzip",
-      "channels": 45,
-      "programs": 3773
-    },
-    "USL_KM": {
-      "path": "shards/usl_km.da47cf4835f9273a.json.gz",
-      "sha256": "da47cf4835f9273a2452d58e4fc3ded444ac04e8d476a30cfbba89c6d828ffed",
-      "bytes": 220404,
-      "decodedBytes": 1043712,
-      "encoding": "gzip",
-      "channels": 61,
-      "programs": 4852
-    },
-    "USL_KG": {
-      "path": "shards/usl_kg.161c6288391eaf91.json.gz",
-      "sha256": "161c6288391eaf91a4a792fe954f049fd124d6c9ac717464b7c5777c7576a87f",
-      "bytes": 134446,
-      "decodedBytes": 660414,
-      "encoding": "gzip",
-      "channels": 40,
-      "programs": 3219
-    },
-    "USL_KL": {
-      "path": "shards/usl_kl.84f85d3a9c371a66.json.gz",
-      "sha256": "84f85d3a9c371a666dbb08f4418eac1072b34d95334d6e6f82a28ae426942e6b",
-      "bytes": 192166,
-      "decodedBytes": 835409,
-      "encoding": "gzip",
-      "channels": 47,
-      "programs": 3938
-    },
-    "USL_KO": {
-      "path": "shards/usl_ko.3161bcec00d1bea0.json.gz",
-      "sha256": "3161bcec00d1bea0d7d71fb1222357c241a3233be67ddddaab66c80e94479f71",
-      "bytes": 199248,
-      "decodedBytes": 989561,
-      "encoding": "gzip",
-      "channels": 61,
-      "programs": 4781
-    },
-    "USL_KC": {
-      "path": "shards/usl_kc.c8fd53ebd082a6d4.json.gz",
-      "sha256": "c8fd53ebd082a6d4694a07ef6389495c5a73d9403ef07340cd6cbec84257b4e4",
-      "bytes": 262720,
-      "decodedBytes": 1220352,
-      "encoding": "gzip",
-      "channels": 70,
-      "programs": 5669
-    },
-    "USL_KD": {
-      "path": "shards/usl_kd.c083b6c6d8d0806a.json.gz",
-      "sha256": "c083b6c6d8d0806a61ad3535a514be66a96b37ff2aa3695e4f9d249867caecea",
-      "bytes": 201107,
-      "decodedBytes": 988559,
-      "encoding": "gzip",
-      "channels": 50,
-      "programs": 4207
-    },
-    "USL_KH": {
-      "path": "shards/usl_kh.cf3e2e88c674edd9.json.gz",
-      "sha256": "cf3e2e88c674edd9bb23d3a573f6d8d6de4b8799c1b3dec7e1d7a169cfa0eea7",
-      "bytes": 151706,
-      "decodedBytes": 732413,
-      "encoding": "gzip",
-      "channels": 44,
-      "programs": 3543
-    },
-    "USL_KW": {
-      "path": "shards/usl_kw.9b77ab27593204b1.json.gz",
-      "sha256": "9b77ab27593204b17cce9fd43fbfde26cc6b3fe3eb79940cc4016911ed6a5b7e",
-      "bytes": 189258,
-      "decodedBytes": 899447,
-      "encoding": "gzip",
-      "channels": 47,
-      "programs": 4129
-    },
-    "USL_KR": {
-      "path": "shards/usl_kr.1190f2a6b57b474e.json.gz",
-      "sha256": "1190f2a6b57b474e03a9da4077070eec976cd76b48bc04e440c2ed4bb13b8c80",
-      "bytes": 204641,
-      "decodedBytes": 929272,
-      "encoding": "gzip",
-      "channels": 56,
-      "programs": 4559
-    },
-    "USL_KI": {
-      "path": "shards/usl_ki.242b897f03710cc0.json.gz",
-      "sha256": "242b897f03710cc0646eb8968d73f8e7389bcc1c6713659a1a3ffaed72b9a856",
-      "bytes": 120023,
-      "decodedBytes": 601959,
-      "encoding": "gzip",
-      "channels": 33,
-      "programs": 2848
-    },
-    "USL_KX": {
-      "path": "shards/usl_kx.78165e982b6ceeab.json.gz",
-      "sha256": "78165e982b6ceeab5297fc84715d778f0733508ab9adb5ab254503c66ddac9a0",
-      "bytes": 157974,
-      "decodedBytes": 760420,
-      "encoding": "gzip",
-      "channels": 43,
-      "programs": 3593
-    },
-    "USL_KY": {
-      "path": "shards/usl_ky.32d711e8b9acbcae.json.gz",
-      "sha256": "32d711e8b9acbcae349eb685770f376ca7cdf322fec45b73e646cab4995a4e98",
-      "bytes": 102637,
-      "decodedBytes": 416189,
-      "encoding": "gzip",
-      "channels": 25,
-      "programs": 2044
-    },
-    "USL_KS": {
-      "path": "shards/usl_ks.37e98e64cf2747a5.json.gz",
-      "sha256": "37e98e64cf2747a5e6ed886cc788f187c9a7e6552f996253ec5d9f0d868f89a9",
-      "bytes": 275532,
-      "decodedBytes": 1301114,
-      "encoding": "gzip",
-      "channels": 76,
-      "programs": 6099
-    },
-    "USL_KQ": {
-      "path": "shards/usl_kq.53e71dcc224838c9.json.gz",
-      "sha256": "53e71dcc224838c95ad7ee1aba0a6f9e2d1102c9cff5bcee1b87f9e962f44ef1",
-      "bytes": 129494,
-      "decodedBytes": 537337,
-      "encoding": "gzip",
-      "channels": 31,
-      "programs": 2621
-    },
-    "USL_KU": {
-      "path": "shards/usl_ku.572b82427643ff72.json.gz",
-      "sha256": "572b82427643ff72e17981517e13848243c64f469b3473baada7fd3cec2e3be6",
-      "bytes": 247786,
-      "decodedBytes": 1263610,
-      "encoding": "gzip",
-      "channels": 69,
-      "programs": 5617
-    },
-    "USL_KJ": {
-      "path": "shards/usl_kj.ff007c43586acb42.json.gz",
-      "sha256": "ff007c43586acb4296d0a5c37c0be8148ed59bc92e8467699b8cf7454331fa3e",
-      "bytes": 82233,
-      "decodedBytes": 383154,
-      "encoding": "gzip",
-      "channels": 23,
-      "programs": 1872
-    },
-    "USL_KK": {
-      "path": "shards/usl_kk.fb5eca3518ac78fe.json.gz",
-      "sha256": "fb5eca3518ac78fee8a2f82aee456fd0ff30181bc21a0a1f496fbbbacc57af72",
-      "bytes": 70829,
-      "decodedBytes": 329146,
-      "encoding": "gzip",
-      "channels": 20,
-      "programs": 1516
-    },
-    "USL_KZ": {
-      "path": "shards/usl_kz.ea4833bc249b851a.json.gz",
-      "sha256": "ea4833bc249b851af66e2d7fa614c7e4720c0ffd8584285e414a323c285be54c",
-      "bytes": 55311,
-      "decodedBytes": 283587,
+      "path": "shards/sa2.94cd2f7e5c78a60f.json.gz",
+      "sha256": "94cd2f7e5c78a60ff77c26cd7cd5735205c7cc5b1ab494664c029542dcd7ac7d",
+      "bytes": 57842,
+      "decodedBytes": 464884,
       "encoding": "gzip",
       "channels": 18,
-      "programs": 1466
+      "programs": 3680
+    },
+    "AE1": {
+      "path": "shards/ae1.4c36916f1cd76181.json.gz",
+      "sha256": "4c36916f1cd76181de6de2604b01c886d584b8543f097e62f7131b3619fef404",
+      "bytes": 833780,
+      "decodedBytes": 7582745,
+      "encoding": "gzip",
+      "channels": 309,
+      "programs": 30245
+    },
+    "BEIN1": {
+      "path": "shards/bein1.119c89673c972530.json.gz",
+      "sha256": "119c89673c9725307137f3ba0fa56135e895d90aa415b85f2fe03bc515b609c0",
+      "bytes": 16366,
+      "decodedBytes": 189545,
+      "encoding": "gzip",
+      "channels": 40,
+      "programs": 1557
+    },
+    "UK1": {
+      "path": "shards/uk1.a628322996921457.json.gz",
+      "sha256": "a6283229969214575207dfb44282db89a054c63099316b1cf0fb876d61bb3b95",
+      "bytes": 1012275,
+      "decodedBytes": 5928244,
+      "encoding": "gzip",
+      "channels": 374,
+      "programs": 28799
+    },
+    "ID1": {
+      "path": "shards/id1.a1b2c97f197329ef.json.gz",
+      "sha256": "a1b2c97f197329ef03ee7f5fededc45fa8158ee5b2295463b97a609886563963",
+      "bytes": 173048,
+      "decodedBytes": 1322817,
+      "encoding": "gzip",
+      "channels": 134,
+      "programs": 11510
+    },
+    "IN2": {
+      "path": "shards/in2.e4e3886bddaa1208.json.gz",
+      "sha256": "e4e3886bddaa120847a5d77e623d2b92e40983df3465ec7c3ca3537e96c5e09c",
+      "bytes": 1783,
+      "decodedBytes": 7618,
+      "encoding": "gzip",
+      "channels": 10,
+      "programs": 76
+    },
+    "IN1": {
+      "path": "shards/in1.99d27848d9055388.json.gz",
+      "sha256": "99d27848d9055388fc8c1bbaabf07f96dd6f3b5294f2b894ae9394efc1320920",
+      "bytes": 1618234,
+      "decodedBytes": 21874483,
+      "encoding": "gzip",
+      "channels": 699,
+      "programs": 81120
+    },
+    "TR1": {
+      "path": "shards/tr1.75cd3b0ddd21d42b.json.gz",
+      "sha256": "75cd3b0ddd21d42bcedde7b681434693c77defb3227e4b8c74a301a99f865587",
+      "bytes": 133897,
+      "decodedBytes": 1006897,
+      "encoding": "gzip",
+      "channels": 129,
+      "programs": 12847
+    },
+    "TR3": {
+      "path": "shards/tr3.1c0f80dcbffbec7c.json.gz",
+      "sha256": "1c0f80dcbffbec7ce1f4e8694baef9ebd8e6d5e994ffab5fee8120f42a82d60f",
+      "bytes": 820773,
+      "decodedBytes": 5738951,
+      "encoding": "gzip",
+      "channels": 235,
+      "programs": 20196
+    },
+    "US2": {
+      "path": "shards/us2.701dbab76d25546e.json.gz",
+      "sha256": "701dbab76d25546ee42473948777f5559a02215853d78447b3809d4ec76826e4",
+      "bytes": 2672348,
+      "decodedBytes": 13969084,
+      "encoding": "gzip",
+      "channels": 767,
+      "programs": 62960
+    },
+    "IN4": {
+      "path": "shards/in4.d3703be2ce418f96.json.gz",
+      "sha256": "d3703be2ce418f96079a9c70a5d5b1230a585f8cf8c81066f85623f8e7dcfe4e",
+      "bytes": 572424,
+      "decodedBytes": 3967279,
+      "encoding": "gzip",
+      "channels": 482,
+      "programs": 18892
+    },
+    "FR1": {
+      "path": "shards/fr1.6f25b0c9c1079ec0.json.gz",
+      "sha256": "6f25b0c9c1079ec0b8af079d885b1900b3be535f589e5037023ba5de987581fd",
+      "bytes": 1372524,
+      "decodedBytes": 6591355,
+      "encoding": "gzip",
+      "channels": 400,
+      "programs": 33817
+    },
+    "DE1": {
+      "path": "shards/de1.36222f00ea18dccf.json.gz",
+      "sha256": "36222f00ea18dccff921274c7b2997870f36d8c585804684f4d3272ce4e45790",
+      "bytes": 1664857,
+      "decodedBytes": 7390260,
+      "encoding": "gzip",
+      "channels": 246,
+      "programs": 20559
+    },
+    "ES1": {
+      "path": "shards/es1.e47ca60297bd907e.json.gz",
+      "sha256": "e47ca60297bd907e3280caacf974242d765d2f95b21d9ae125331cd6d396ea49",
+      "bytes": 1029988,
+      "decodedBytes": 4821504,
+      "encoding": "gzip",
+      "channels": 240,
+      "programs": 18830
+    },
+    "GR1": {
+      "path": "shards/gr1.6ac9417162c5ea3e.json.gz",
+      "sha256": "6ac9417162c5ea3eee3fac42877542ff5d3338f1d77b7af0d722672c3371537b",
+      "bytes": 847872,
+      "decodedBytes": 6802781,
+      "encoding": "gzip",
+      "channels": 281,
+      "programs": 17357
+    },
+    "NL1": {
+      "path": "shards/nl1.922dc578cc6a31fd.json.gz",
+      "sha256": "922dc578cc6a31fda02d309386a4aa62fea2f5e9e5b959c5adea9910a188e95a",
+      "bytes": 891663,
+      "decodedBytes": 4353570,
+      "encoding": "gzip",
+      "channels": 155,
+      "programs": 18925
+    },
+    "PL1": {
+      "path": "shards/pl1.ef61be20e7266f97.json.gz",
+      "sha256": "ef61be20e7266f9792ce2ec606b6cc523f880b5631bd45515bf8b8f6f8fcccf0",
+      "bytes": 3168190,
+      "decodedBytes": 17130417,
+      "encoding": "gzip",
+      "channels": 502,
+      "programs": 62077
+    },
+    "CZ1": {
+      "path": "shards/cz1.23665597fcbbae61.json.gz",
+      "sha256": "23665597fcbbae61ae306ab4a444ff547dcfe3c63f5088e337fbe19593e68b31",
+      "bytes": 3842432,
+      "decodedBytes": 18807632,
+      "encoding": "gzip",
+      "channels": 750,
+      "programs": 71050
+    },
+    "SK1": {
+      "path": "shards/sk1.6d6423bed8f6f67f.json.gz",
+      "sha256": "6d6423bed8f6f67f24955993d01a3061b94e697be643649c4d4711ff7cde4ae7",
+      "bytes": 910527,
+      "decodedBytes": 4316247,
+      "encoding": "gzip",
+      "channels": 158,
+      "programs": 14823
+    },
+    "HU1": {
+      "path": "shards/hu1.54668f7607ee4091.json.gz",
+      "sha256": "54668f7607ee409162389af34b4017dee4e6aafec463ebb2bd5599875083c4fd",
+      "bytes": 928948,
+      "decodedBytes": 4814415,
+      "encoding": "gzip",
+      "channels": 161,
+      "programs": 16077
+    },
+    "RS1": {
+      "path": "shards/rs1.dc2b420ff0a9b99d.json.gz",
+      "sha256": "dc2b420ff0a9b99db4e5a984ad21289b9ddbb6ae7d070c3b6c088438bacf3392",
+      "bytes": 2618345,
+      "decodedBytes": 17317117,
+      "encoding": "gzip",
+      "channels": 611,
+      "programs": 58957
+    },
+    "HR1": {
+      "path": "shards/hr1.ef7c1b1813b0c477.json.gz",
+      "sha256": "ef7c1b1813b0c477fa886dbb48742f33df78ef5819970f9e9cb2b43c0cd6060d",
+      "bytes": 736489,
+      "decodedBytes": 3701916,
+      "encoding": "gzip",
+      "channels": 188,
+      "programs": 17589
+    },
+    "BA1": {
+      "path": "shards/ba1.edfef1dbc8dcb946.json.gz",
+      "sha256": "edfef1dbc8dcb9467965bf3b8bdc499021f673c55fe19ecc641a9b2bcdd4f5a2",
+      "bytes": 1093445,
+      "decodedBytes": 8360387,
+      "encoding": "gzip",
+      "channels": 225,
+      "programs": 18873
+    },
+    "IT1": {
+      "path": "shards/it1.491fedb3a4e82d26.json.gz",
+      "sha256": "491fedb3a4e82d2616237a616728376c9c2a03523cf3b44b7626a220d48f7187",
+      "bytes": 744079,
+      "decodedBytes": 3661201,
+      "encoding": "gzip",
+      "channels": 149,
+      "programs": 15034
+    },
+    "BG1": {
+      "path": "shards/bg1.ec7a56f7f7d475a2.json.gz",
+      "sha256": "ec7a56f7f7d475a2ef853da9aafd72a78285532776f36c456edc4cff0fa3bbac",
+      "bytes": 164420,
+      "decodedBytes": 1146834,
+      "encoding": "gzip",
+      "channels": 67,
+      "programs": 4598
+    },
+    "ZA1": {
+      "path": "shards/za1.98d38563f251e753.json.gz",
+      "sha256": "98d38563f251e753afdba06f88c147c39a94fb4c0865307036bdbca6d1cfb3ce",
+      "bytes": 515606,
+      "decodedBytes": 2438672,
+      "encoding": "gzip",
+      "channels": 125,
+      "programs": 10693
+    },
+    "AL1": {
+      "path": "shards/al1.9b24fd939c48f868.json.gz",
+      "sha256": "9b24fd939c48f868749e3a8d5baaff553dd8ab9f1001caef919afb6b067f23e0",
+      "bytes": 331287,
+      "decodedBytes": 1897300,
+      "encoding": "gzip",
+      "channels": 172,
+      "programs": 10681
+    },
+    "IL1": {
+      "path": "shards/il1.074d5301c8dabd8e.json.gz",
+      "sha256": "074d5301c8dabd8e0d5860a6d4e2be9a58a4408d6a34a03242ca25d77eb3b74b",
+      "bytes": 337694,
+      "decodedBytes": 2009565,
+      "encoding": "gzip",
+      "channels": 106,
+      "programs": 6538
+    },
+    "SG1": {
+      "path": "shards/sg1.d294867981e6cc50.json.gz",
+      "sha256": "d294867981e6cc50823d4f9e4377b0c921accaa617e8d49c0208f2a0d9a88df2",
+      "bytes": 504606,
+      "decodedBytes": 2961845,
+      "encoding": "gzip",
+      "channels": 130,
+      "programs": 12497
+    },
+    "MY1": {
+      "path": "shards/my1.769deea6792ae592.json.gz",
+      "sha256": "769deea6792ae592ddce98f877e606f77032e96204e34aa015f91dd638e02bd1",
+      "bytes": 349907,
+      "decodedBytes": 2148928,
+      "encoding": "gzip",
+      "channels": 130,
+      "programs": 10407
+    },
+    "IE1": {
+      "path": "shards/ie1.99055947494b0fab.json.gz",
+      "sha256": "99055947494b0fab5aceb87eb8c79c912ab60bca0129b086ca8f5b34efabd8a2",
+      "bytes": 834445,
+      "decodedBytes": 3530219,
+      "encoding": "gzip",
+      "channels": 155,
+      "programs": 14416
+    },
+    "CH1": {
+      "path": "shards/ch1.6c1e2543d6a00bf4.json.gz",
+      "sha256": "6c1e2543d6a00bf4c0cd5dd5b4197f16822115db32bdb638316e4c241ecd1c72",
+      "bytes": 2928594,
+      "decodedBytes": 14479648,
+      "encoding": "gzip",
+      "channels": 725,
+      "programs": 63283
+    },
+    "CO1": {
+      "path": "shards/co1.0d56f30526a9ab56.json.gz",
+      "sha256": "0d56f30526a9ab56a8df58bf8afe8a2c5e05e44b4c157b244ba5efed60765d88",
+      "bytes": 378803,
+      "decodedBytes": 1962878,
+      "encoding": "gzip",
+      "channels": 83,
+      "programs": 8393
+    },
+    "AU1": {
+      "path": "shards/au1.8f435e1ea0e47adf.json.gz",
+      "sha256": "8f435e1ea0e47adffc87a59f9a048ed20b8c9c467c732bb8da4af9710acd9f47",
+      "bytes": 1521401,
+      "decodedBytes": 6456797,
+      "encoding": "gzip",
+      "channels": 279,
+      "programs": 29865
+    },
+    "BR2": {
+      "path": "shards/br2.2e1e4ecd68247968.json.gz",
+      "sha256": "2e1e4ecd6824796873bd8dff2df8737a87bd36235c193af6554d18e0f2075f40",
+      "bytes": 107955,
+      "decodedBytes": 758577,
+      "encoding": "gzip",
+      "channels": 92,
+      "programs": 8514
+    },
+    "PLEX1": {
+      "path": "shards/plex1.868d406e0fd16687.json.gz",
+      "sha256": "868d406e0fd16687c874e545404400837a3f2a359dd99376fc05a9871074bb2f",
+      "bytes": 2688681,
+      "decodedBytes": 12954840,
+      "encoding": "gzip",
+      "channels": 704,
+      "programs": 64838
+    },
+    "NZ1": {
+      "path": "shards/nz1.39ee9e6f1692cb51.json.gz",
+      "sha256": "39ee9e6f1692cb51ef495943710e81c5ed1b12577673622a890949ecad421a13",
+      "bytes": 275382,
+      "decodedBytes": 1434863,
+      "encoding": "gzip",
+      "channels": 74,
+      "programs": 6466
+    },
+    "RAKUTEN1": {
+      "path": "shards/rakuten1.db8f9c6f451f90d0.json.gz",
+      "sha256": "db8f9c6f451f90d09358f432aa0664a6705dec757e8d38083874f5416520ad74",
+      "bytes": 2307618,
+      "decodedBytes": 12935474,
+      "encoding": "gzip",
+      "channels": 519,
+      "programs": 44422
+    },
+    "CA2": {
+      "path": "shards/ca2.b4c3b495a4d18d2e.json.gz",
+      "sha256": "b4c3b495a4d18d2eea383b306995148d5a32e37bf7448beb4d0815bfa422e07e",
+      "bytes": 2290461,
+      "decodedBytes": 11096341,
+      "encoding": "gzip",
+      "channels": 659,
+      "programs": 50444
+    },
+    "AT1": {
+      "path": "shards/at1.4ecfd7bd27f64664.json.gz",
+      "sha256": "4ecfd7bd27f64664a32c53c1b410f3269eca75e217404319a8e6acc0f8ffddab",
+      "bytes": 1418097,
+      "decodedBytes": 6361715,
+      "encoding": "gzip",
+      "channels": 136,
+      "programs": 13910
+    },
+    "SE1": {
+      "path": "shards/se1.f6a32ae674a4541e.json.gz",
+      "sha256": "f6a32ae674a4541e394fec08366302f3f86cf7fd0ee04a5874dfa3b74a924c9c",
+      "bytes": 585842,
+      "decodedBytes": 2504392,
+      "encoding": "gzip",
+      "channels": 123,
+      "programs": 10799
+    },
+    "NO1": {
+      "path": "shards/no1.ca8bc5c57b26e54a.json.gz",
+      "sha256": "ca8bc5c57b26e54a381531bf24d3bfa223afd0a06d129bed2de5377afa961727",
+      "bytes": 395147,
+      "decodedBytes": 2653011,
+      "encoding": "gzip",
+      "channels": 122,
+      "programs": 9348
+    },
+    "FI1": {
+      "path": "shards/fi1.b7ae7964a831c076.json.gz",
+      "sha256": "b7ae7964a831c076bc8607932c4de298c786538d8595f22ddcb765bfc3b7d048",
+      "bytes": 599056,
+      "decodedBytes": 2472335,
+      "encoding": "gzip",
+      "channels": 98,
+      "programs": 8818
+    },
+    "DK1": {
+      "path": "shards/dk1.cbfaa83b1ddaeb0d.json.gz",
+      "sha256": "cbfaa83b1ddaeb0d226af5fc1cace031a889ac4098d67588a52f3b6d1c884cce",
+      "bytes": 854242,
+      "decodedBytes": 3893493,
+      "encoding": "gzip",
+      "channels": 146,
+      "programs": 11073
+    },
+    "PT1": {
+      "path": "shards/pt1.b67cfb1889390610.json.gz",
+      "sha256": "b67cfb1889390610c6ed1aee2e4529d105ce065e0a7d799e9972c61b3cbfc748",
+      "bytes": 721158,
+      "decodedBytes": 3602775,
+      "encoding": "gzip",
+      "channels": 166,
+      "programs": 14773
+    },
+    "BE2": {
+      "path": "shards/be2.dfff720ae53eecaa.json.gz",
+      "sha256": "dfff720ae53eecaa2360681abc1aa583f2e5544c44b61996a56cf11bbb8715b4",
+      "bytes": 2814771,
+      "decodedBytes": 14227732,
+      "encoding": "gzip",
+      "channels": 535,
+      "programs": 51758
+    },
+    "IPTVEPG_ES": {
+      "path": "shards/iptvepg_es.c63da15d256d84c3.json.gz",
+      "sha256": "c63da15d256d84c38c99fe96ad652e53c23e25573dc0946876bf0ba1f52f621e",
+      "bytes": 1111419,
+      "decodedBytes": 5844909,
+      "encoding": "gzip",
+      "channels": 269,
+      "programs": 18870
+    },
+    "IPTVEPG_FR": {
+      "path": "shards/iptvepg_fr.777af08719e996a7.json.gz",
+      "sha256": "777af08719e996a7eac4552aee74983514a477828fe78ad3d23a5a88c3a1cb2b",
+      "bytes": 1487905,
+      "decodedBytes": 6881035,
+      "encoding": "gzip",
+      "channels": 377,
+      "programs": 34073
+    },
+    "USL_WC": {
+      "path": "shards/usl_wc.78327851a945168a.json.gz",
+      "sha256": "78327851a945168a889de406a4d779194777557348d46cee70f9b7638c3c2bd6",
+      "bytes": 323011,
+      "decodedBytes": 1468269,
+      "encoding": "gzip",
+      "channels": 67,
+      "programs": 6994
+    },
+    "USL_WG": {
+      "path": "shards/usl_wg.09619e921856eda9.json.gz",
+      "sha256": "09619e921856eda9d3fa27711bb81d7a93c2ff4f399e93068253f92786725bab",
+      "bytes": 254561,
+      "decodedBytes": 1127045,
+      "encoding": "gzip",
+      "channels": 55,
+      "programs": 5506
+    },
+    "USL_WS": {
+      "path": "shards/usl_ws.992cf87731f35968.json.gz",
+      "sha256": "992cf87731f3596893de50996a0050bd3942c803eb161b45274853434064c989",
+      "bytes": 345804,
+      "decodedBytes": 1467052,
+      "encoding": "gzip",
+      "channels": 68,
+      "programs": 6897
+    },
+    "USL_WB": {
+      "path": "shards/usl_wb.2c38fe421e063414.json.gz",
+      "sha256": "2c38fe421e0634144c687e2197bd93326656eac61dfac7f064afbae654738cfc",
+      "bytes": 378530,
+      "decodedBytes": 1568418,
+      "encoding": "gzip",
+      "channels": 75,
+      "programs": 7338
+    },
+    "USL_WD": {
+      "path": "shards/usl_wd.4d65fb5507fb1425.json.gz",
+      "sha256": "4d65fb5507fb1425588c1073bf1327025953a08c96a9fe3633dfbcd0b5bfb303",
+      "bytes": 342244,
+      "decodedBytes": 1602533,
+      "encoding": "gzip",
+      "channels": 72,
+      "programs": 7428
+    },
+    "USL_WT": {
+      "path": "shards/usl_wt.66cfd2ed220eb87b.json.gz",
+      "sha256": "66cfd2ed220eb87bcb3544ee7bb097ee5bc1262a2afcc6c082d1eff763ec6644",
+      "bytes": 487231,
+      "decodedBytes": 2094521,
+      "encoding": "gzip",
+      "channels": 102,
+      "programs": 10152
+    },
+    "USL_WW": {
+      "path": "shards/usl_ww.a6c0ecbf97e64ffc.json.gz",
+      "sha256": "a6c0ecbf97e64ffce16a99da1134545cffb550d2cb83763ba8b598a7db6bd82d",
+      "bytes": 207651,
+      "decodedBytes": 897552,
+      "encoding": "gzip",
+      "channels": 45,
+      "programs": 4307
+    },
+    "USL_WI": {
+      "path": "shards/usl_wi.26af62545f4299a3.json.gz",
+      "sha256": "26af62545f4299a3cf914b18b26bd874ac816017a31ae58bb64fd9a15f2f0b55",
+      "bytes": 228201,
+      "decodedBytes": 944236,
+      "encoding": "gzip",
+      "channels": 49,
+      "programs": 4574
+    },
+    "USL_WZ": {
+      "path": "shards/usl_wz.13137c9a4d1094ac.json.gz",
+      "sha256": "13137c9a4d1094ac3464a6de8eaf6053bc0d89d2754f7efad3095f2525d42da6",
+      "bytes": 96711,
+      "decodedBytes": 416079,
+      "encoding": "gzip",
+      "channels": 21,
+      "programs": 1958
+    },
+    "USL_WF": {
+      "path": "shards/usl_wf.597a13aaaefaa13d.json.gz",
+      "sha256": "597a13aaaefaa13db7f85b3f824bb8589a9fd45d83699500008cfab316dfab54",
+      "bytes": 303380,
+      "decodedBytes": 1334483,
+      "encoding": "gzip",
+      "channels": 62,
+      "programs": 6151
+    },
+    "USL_WX": {
+      "path": "shards/usl_wx.c05c1952bb62c70c.json.gz",
+      "sha256": "c05c1952bb62c70cf379948b26b9da9770822d8c32019499460cf2a581c7fbc9",
+      "bytes": 154721,
+      "decodedBytes": 604785,
+      "encoding": "gzip",
+      "channels": 29,
+      "programs": 2878
+    },
+    "USL_WR": {
+      "path": "shards/usl_wr.e20e0f475bbc49ec.json.gz",
+      "sha256": "e20e0f475bbc49ecc8f46ac94a21006f349cc68e71736c7aa905e5836bb3f3b6",
+      "bytes": 231038,
+      "decodedBytes": 1043078,
+      "encoding": "gzip",
+      "channels": 49,
+      "programs": 4671
+    },
+    "USL_WL": {
+      "path": "shards/usl_wl.ddd7a9028f3d1e9f.json.gz",
+      "sha256": "ddd7a9028f3d1e9fb2e0d67b656a845fae53506241723b5a1cac209d53b8b43d",
+      "bytes": 294875,
+      "decodedBytes": 1250044,
+      "encoding": "gzip",
+      "channels": 61,
+      "programs": 6158
+    },
+    "USL_X": {
+      "path": "shards/usl_x.49fa4d4f93ef1f72.json.gz",
+      "sha256": "49fa4d4f93ef1f723865da812b3b19bc4d5b66f748c1179827fdeaa76ef08397",
+      "bytes": 7323544,
+      "decodedBytes": 34438198,
+      "encoding": "gzip",
+      "channels": 1682,
+      "programs": 166670
+    },
+    "USL_WA": {
+      "path": "shards/usl_wa.c570004377ab4c9e.json.gz",
+      "sha256": "c570004377ab4c9e792f3b60d15b1502cc782e5d88366b46fcb25d1937462d47",
+      "bytes": 255556,
+      "decodedBytes": 1187926,
+      "encoding": "gzip",
+      "channels": 60,
+      "programs": 5923
+    },
+    "USL_WY": {
+      "path": "shards/usl_wy.28dea87b3d31441d.json.gz",
+      "sha256": "28dea87b3d31441d639aa42485be082d358f9d077a6aa5b500286c72d8233fda",
+      "bytes": 155771,
+      "decodedBytes": 670756,
+      "encoding": "gzip",
+      "channels": 31,
+      "programs": 3187
+    },
+    "USL_WU": {
+      "path": "shards/usl_wu.2a34f5e32e7434e1.json.gz",
+      "sha256": "2a34f5e32e7434e149fda3563b63e0f51ac066d988a53a64c106bafc4c4af1cb",
+      "bytes": 282455,
+      "decodedBytes": 1305177,
+      "encoding": "gzip",
+      "channels": 60,
+      "programs": 6123
+    },
+    "USL_WH": {
+      "path": "shards/usl_wh.0b414f2fee013c7b.json.gz",
+      "sha256": "0b414f2fee013c7b1a0ad75be98bf11cc7087994a2d072b1192314729a5edf6d",
+      "bytes": 281406,
+      "decodedBytes": 1226662,
+      "encoding": "gzip",
+      "channels": 59,
+      "programs": 5999
+    },
+    "USL_WV": {
+      "path": "shards/usl_wv.e28390b10746dc0d.json.gz",
+      "sha256": "e28390b10746dc0d1aa3255d6d5f473321dd1955b3d4a579b09112cb53108c30",
+      "bytes": 247768,
+      "decodedBytes": 1054204,
+      "encoding": "gzip",
+      "channels": 50,
+      "programs": 5117
+    },
+    "USL_WP": {
+      "path": "shards/usl_wp.0547c9510a9e1418.json.gz",
+      "sha256": "0547c9510a9e141889d220dc8fff743d3d005bdce131856aaf5a0f3a41cf6f3d",
+      "bytes": 355864,
+      "decodedBytes": 1512367,
+      "encoding": "gzip",
+      "channels": 73,
+      "programs": 7230
+    },
+    "USL_WO": {
+      "path": "shards/usl_wo.013b18f676a8d192.json.gz",
+      "sha256": "013b18f676a8d192b3ada21adfc01738de727cb19cdb729f47e86edd1ceb4da9",
+      "bytes": 189641,
+      "decodedBytes": 875178,
+      "encoding": "gzip",
+      "channels": 45,
+      "programs": 4018
+    },
+    "USL_WN": {
+      "path": "shards/usl_wn.6c709f3ed976a85f.json.gz",
+      "sha256": "6c709f3ed976a85ff589291ec4cee728ace8cc313dc9d40c9aeb3d7189135209",
+      "bytes": 321982,
+      "decodedBytes": 1399381,
+      "encoding": "gzip",
+      "channels": 66,
+      "programs": 6810
+    },
+    "USL_WM": {
+      "path": "shards/usl_wm.223d13616e5e6f7a.json.gz",
+      "sha256": "223d13616e5e6f7aebbea10bf56f7b94f63654573a8588e568f1bdf28154236c",
+      "bytes": 324854,
+      "decodedBytes": 1528855,
+      "encoding": "gzip",
+      "channels": 71,
+      "programs": 7444
+    },
+    "USL_WJ": {
+      "path": "shards/usl_wj.81b6880d99477c51.json.gz",
+      "sha256": "81b6880d99477c510a11cfaf72a9060a5d6b3d73661c979ceecbf9327b668f05",
+      "bytes": 209059,
+      "decodedBytes": 899722,
+      "encoding": "gzip",
+      "channels": 46,
+      "programs": 4710
+    },
+    "USL_WE": {
+      "path": "shards/usl_we.0a717a36294f26e4.json.gz",
+      "sha256": "0a717a36294f26e4ee6077ed934f2608b8512f38f862ff59f3f0af244389ce84",
+      "bytes": 220535,
+      "decodedBytes": 999070,
+      "encoding": "gzip",
+      "channels": 53,
+      "programs": 4781
+    },
+    "USL_WQ": {
+      "path": "shards/usl_wq.082119b491b0caca.json.gz",
+      "sha256": "082119b491b0cacab80dd95d1a3a87a67a5171dd7498357a64353a5046960ac4",
+      "bytes": 112369,
+      "decodedBytes": 494367,
+      "encoding": "gzip",
+      "channels": 25,
+      "programs": 2049
+    },
+    "USL_WK": {
+      "path": "shards/usl_wk.a90e093ce736a99b.json.gz",
+      "sha256": "a90e093ce736a99b89f57c0258b0d5dc8383d91106fb90ab0b6c0c6167573667",
+      "bytes": 239562,
+      "decodedBytes": 1059784,
+      "encoding": "gzip",
+      "channels": 50,
+      "programs": 5064
+    },
+    "USL_KP": {
+      "path": "shards/usl_kp.c6d4a35e1fe46cde.json.gz",
+      "sha256": "c6d4a35e1fe46cded0731d11a0c165f87bb5a34b6eac15984b3885125d31863b",
+      "bytes": 363872,
+      "decodedBytes": 1498222,
+      "encoding": "gzip",
+      "channels": 70,
+      "programs": 6949
+    },
+    "USL_KV": {
+      "path": "shards/usl_kv.c926c6f9e5887465.json.gz",
+      "sha256": "c926c6f9e588746569f6d40c6933dec3913161adf3c88946d1ac99da8712dc13",
+      "bytes": 211756,
+      "decodedBytes": 905862,
+      "encoding": "gzip",
+      "channels": 48,
+      "programs": 4129
+    },
+    "USL_KA": {
+      "path": "shards/usl_ka.c4365034b7cf8cb4.json.gz",
+      "sha256": "c4365034b7cf8cb4373e7f67dadaad8b229996f7d39e580ca2af820d37e8b091",
+      "bytes": 376192,
+      "decodedBytes": 1619051,
+      "encoding": "gzip",
+      "channels": 75,
+      "programs": 7512
+    },
+    "USL_KF": {
+      "path": "shards/usl_kf.63d25bdee43b1b10.json.gz",
+      "sha256": "63d25bdee43b1b1046e438bf21cee92d18fed1beada3ee058f3ba8706e288fd0",
+      "bytes": 243724,
+      "decodedBytes": 1133142,
+      "encoding": "gzip",
+      "channels": 58,
+      "programs": 5389
+    },
+    "USL_KB": {
+      "path": "shards/usl_kb.c07f88092520e47f.json.gz",
+      "sha256": "c07f88092520e47f822dcd279d63053e83edb29793250d97edf27b77d2ac9b15",
+      "bytes": 229861,
+      "decodedBytes": 1038552,
+      "encoding": "gzip",
+      "channels": 57,
+      "programs": 5128
+    },
+    "USL_KT": {
+      "path": "shards/usl_kt.e6e548e9afc67380.json.gz",
+      "sha256": "e6e548e9afc67380cfc574eb94fa44fa3ef9befc89cc8f48c99ad701cb531da9",
+      "bytes": 541404,
+      "decodedBytes": 2380892,
+      "encoding": "gzip",
+      "channels": 114,
+      "programs": 10910
+    },
+    "USL_KE": {
+      "path": "shards/usl_ke.c58c122d4cdb3175.json.gz",
+      "sha256": "c58c122d4cdb3175d6f7165ff69f96251bfed891dc249897b3648b6ab3365a90",
+      "bytes": 245123,
+      "decodedBytes": 1036677,
+      "encoding": "gzip",
+      "channels": 52,
+      "programs": 4982
+    },
+    "USL_KN": {
+      "path": "shards/usl_kn.d67a53f4014b2a83.json.gz",
+      "sha256": "d67a53f4014b2a839ad107aa1dac28bcf5e16b406abf7960cd3f5b5d5ea6e653",
+      "bytes": 208026,
+      "decodedBytes": 921991,
+      "encoding": "gzip",
+      "channels": 45,
+      "programs": 4366
+    },
+    "USL_KM": {
+      "path": "shards/usl_km.43f74ea8fcb2bad2.json.gz",
+      "sha256": "43f74ea8fcb2bad2cc0df55c9f0b376fcbba9cd3c90cfe7d389d8c168b2fba6d",
+      "bytes": 280282,
+      "decodedBytes": 1187815,
+      "encoding": "gzip",
+      "channels": 61,
+      "programs": 5709
+    },
+    "USL_KG": {
+      "path": "shards/usl_kg.86132c78881bfeb2.json.gz",
+      "sha256": "86132c78881bfeb2c5211472becdbc9a20747658c1c05ae3d862df56f1bf990b",
+      "bytes": 172015,
+      "decodedBytes": 779044,
+      "encoding": "gzip",
+      "channels": 40,
+      "programs": 3785
+    },
+    "USL_KL": {
+      "path": "shards/usl_kl.6c7218042246d48e.json.gz",
+      "sha256": "6c7218042246d48e4177b42b20e9a8005ead397732581c3eb62a3e786595764e",
+      "bytes": 240541,
+      "decodedBytes": 995174,
+      "encoding": "gzip",
+      "channels": 47,
+      "programs": 4641
+    },
+    "USL_KO": {
+      "path": "shards/usl_ko.82fb50eb0dd652bb.json.gz",
+      "sha256": "82fb50eb0dd652bbdd73c9c5539a44d1ea3dacff520d4df4fc080292bd2cf955",
+      "bytes": 255803,
+      "decodedBytes": 1176853,
+      "encoding": "gzip",
+      "channels": 61,
+      "programs": 5615
+    },
+    "USL_KC": {
+      "path": "shards/usl_kc.01a61cfbdb04c010.json.gz",
+      "sha256": "01a61cfbdb04c0106497024828611e09fa492004086cc9af4b2f5f5a85af1859",
+      "bytes": 336224,
+      "decodedBytes": 1441640,
+      "encoding": "gzip",
+      "channels": 70,
+      "programs": 6735
+    },
+    "USL_KD": {
+      "path": "shards/usl_kd.6d9cc0541021b9ea.json.gz",
+      "sha256": "6d9cc0541021b9ea32d498dfa941f7b913c64041cb7a3df0ba72678210f88361",
+      "bytes": 259121,
+      "decodedBytes": 1149133,
+      "encoding": "gzip",
+      "channels": 50,
+      "programs": 5008
+    },
+    "USL_KH": {
+      "path": "shards/usl_kh.0e4243006547372d.json.gz",
+      "sha256": "0e4243006547372dd5f11c881fc7fa1e954774ab3b0acdea95742e982671b1ee",
+      "bytes": 194312,
+      "decodedBytes": 867913,
+      "encoding": "gzip",
+      "channels": 44,
+      "programs": 4180
+    },
+    "USL_KW": {
+      "path": "shards/usl_kw.bb81cb04b723a7e9.json.gz",
+      "sha256": "bb81cb04b723a7e915eaa166459c70be47e34a2829262e08042ad391eae77333",
+      "bytes": 235879,
+      "decodedBytes": 1043413,
+      "encoding": "gzip",
+      "channels": 47,
+      "programs": 4874
+    },
+    "USL_KR": {
+      "path": "shards/usl_kr.b04c7e3c60752229.json.gz",
+      "sha256": "b04c7e3c607522297c886b3f5fbe1b13946b363cb8ed76fceee3232018cf64bd",
+      "bytes": 258581,
+      "decodedBytes": 1104929,
+      "encoding": "gzip",
+      "channels": 56,
+      "programs": 5441
+    },
+    "USL_KI": {
+      "path": "shards/usl_ki.2db16177fb8bd708.json.gz",
+      "sha256": "2db16177fb8bd7081f0bba0f767212569326f480bfba793e9d7bda5cf8955897",
+      "bytes": 154806,
+      "decodedBytes": 685973,
+      "encoding": "gzip",
+      "channels": 33,
+      "programs": 3332
+    },
+    "USL_KX": {
+      "path": "shards/usl_kx.1e6cbecb115e99c9.json.gz",
+      "sha256": "1e6cbecb115e99c92c23e8e721d05b80f10f032d0f0dc8e9c2febd5893a024bb",
+      "bytes": 203302,
+      "decodedBytes": 891430,
+      "encoding": "gzip",
+      "channels": 43,
+      "programs": 4247
+    },
+    "USL_KY": {
+      "path": "shards/usl_ky.a32b3c3b877bf295.json.gz",
+      "sha256": "a32b3c3b877bf295a220dbd7822f639b72e7e75eb193eeaad88286333e3c9476",
+      "bytes": 127163,
+      "decodedBytes": 490413,
+      "encoding": "gzip",
+      "channels": 25,
+      "programs": 2401
+    },
+    "USL_KS": {
+      "path": "shards/usl_ks.c6c1fc9f3bbd46e5.json.gz",
+      "sha256": "c6c1fc9f3bbd46e53d173acd6e4a21dcaac07d2958ebaa44f56d8aea417585dd",
+      "bytes": 345122,
+      "decodedBytes": 1519538,
+      "encoding": "gzip",
+      "channels": 76,
+      "programs": 7163
+    },
+    "USL_KQ": {
+      "path": "shards/usl_kq.877a1aef3fde0a27.json.gz",
+      "sha256": "877a1aef3fde0a274b11df07b4bc284de5710800c6fd32038ee45c83071e5c26",
+      "bytes": 157765,
+      "decodedBytes": 623137,
+      "encoding": "gzip",
+      "channels": 31,
+      "programs": 3073
+    },
+    "USL_KU": {
+      "path": "shards/usl_ku.16f4b5f9ca508901.json.gz",
+      "sha256": "16f4b5f9ca508901d6b9173190d908ff58545e200b0395119b0951cd82f2fa9f",
+      "bytes": 318077,
+      "decodedBytes": 1495946,
+      "encoding": "gzip",
+      "channels": 69,
+      "programs": 6822
+    },
+    "USL_KJ": {
+      "path": "shards/usl_kj.63283db764e21ab9.json.gz",
+      "sha256": "63283db764e21ab9e1fd7c1d0800f8e8e48487e14c4fa0ea9110b10dbb9e0e3d",
+      "bytes": 105095,
+      "decodedBytes": 448212,
+      "encoding": "gzip",
+      "channels": 23,
+      "programs": 2193
+    },
+    "USL_KK": {
+      "path": "shards/usl_kk.dbda669f148df9e0.json.gz",
+      "sha256": "dbda669f148df9e090490a161855b12a24792f2ba186139d7f6326a6e456c9fa",
+      "bytes": 90240,
+      "decodedBytes": 390004,
+      "encoding": "gzip",
+      "channels": 20,
+      "programs": 1820
+    },
+    "USL_KZ": {
+      "path": "shards/usl_kz.8affd04676c0cb4e.json.gz",
+      "sha256": "8affd04676c0cb4e1232113620a00fb1f38e3f5ce5f78c279b415d46b7082d40",
+      "bytes": 69303,
+      "decodedBytes": 339454,
+      "encoding": "gzip",
+      "channels": 18,
+      "programs": 1740
+    },
+    "IPTVEPG_RU": {
+      "path": "shards/iptvepg_ru.55ad835ac44e71e1.json.gz",
+      "sha256": "55ad835ac44e71e1c0c7af389a77581e4e607d52d2cb859f7fb0a7ea5c674459",
+      "bytes": 1170840,
+      "decodedBytes": 11371491,
+      "encoding": "gzip",
+      "channels": 190,
+      "programs": 21891
     },
     "MENA": {
-      "path": "shards/mena.4e6635cc9c6a6319.json.gz",
-      "sha256": "4e6635cc9c6a631931dd3da4a1dd933b03544704dc47fba0f1ebb36c03342367",
-      "bytes": 1267201,
-      "decodedBytes": 10876227,
+      "path": "shards/mena.0ba816dce6212015.json.gz",
+      "sha256": "0ba816dce6212015835ccaa44170d45cb61c8b415dbc8ae78be918e9414d5878",
+      "bytes": 1218398,
+      "decodedBytes": 10297411,
       "encoding": "gzip",
-      "channels": 490,
-      "programs": 46312
+      "channels": 499,
+      "programs": 44247
     }
   },
   "aliases": {
@@ -948,14 +948,14 @@
     "ALJAZEERA1": [
       "ALJAZEERA1"
     ],
+    "SA2": [
+      "SA2"
+    ],
     "AE1": [
       "AE1"
     ],
     "BEIN1": [
       "BEIN1"
-    ],
-    "SA2": [
-      "SA2"
     ],
     "UK1": [
       "UK1"
@@ -963,41 +963,38 @@
     "ID1": [
       "ID1"
     ],
-    "IN1": [
-      "IN1"
-    ],
     "IN2": [
       "IN2"
     ],
-    "IN4": [
-      "IN4"
-    ],
-    "TR3": [
-      "TR3"
+    "IN1": [
+      "IN1"
     ],
     "TR1": [
       "TR1"
     ],
-    "DE1": [
-      "DE1"
-    ],
-    "FR1": [
-      "FR1"
+    "TR3": [
+      "TR3"
     ],
     "US2": [
       "US2"
     ],
-    "NL1": [
-      "NL1"
+    "IN4": [
+      "IN4"
     ],
-    "GR1": [
-      "GR1"
+    "FR1": [
+      "FR1"
+    ],
+    "DE1": [
+      "DE1"
     ],
     "ES1": [
       "ES1"
     ],
-    "IT1": [
-      "IT1"
+    "GR1": [
+      "GR1"
+    ],
+    "NL1": [
+      "NL1"
     ],
     "PL1": [
       "PL1"
@@ -1011,17 +1008,20 @@
     "HU1": [
       "HU1"
     ],
-    "BA1": [
-      "BA1"
-    ],
-    "BG1": [
-      "BG1"
-    ],
     "RS1": [
       "RS1"
     ],
     "HR1": [
       "HR1"
+    ],
+    "BA1": [
+      "BA1"
+    ],
+    "IT1": [
+      "IT1"
+    ],
+    "BG1": [
+      "BG1"
     ],
     "ZA1": [
       "ZA1"
@@ -1038,32 +1038,35 @@
     "MY1": [
       "MY1"
     ],
-    "CH1": [
-      "CH1"
-    ],
     "IE1": [
       "IE1"
     ],
-    "AU1": [
-      "AU1"
+    "CH1": [
+      "CH1"
     ],
     "CO1": [
       "CO1"
     ],
+    "AU1": [
+      "AU1"
+    ],
     "BR2": [
       "BR2"
-    ],
-    "NZ1": [
-      "NZ1"
     ],
     "PLEX1": [
       "PLEX1"
     ],
-    "AT1": [
-      "AT1"
+    "NZ1": [
+      "NZ1"
     ],
     "RAKUTEN1": [
       "RAKUTEN1"
+    ],
+    "CA2": [
+      "CA2"
+    ],
+    "AT1": [
+      "AT1"
     ],
     "SE1": [
       "SE1"
@@ -1071,23 +1074,17 @@
     "NO1": [
       "NO1"
     ],
-    "CA2": [
-      "CA2"
+    "FI1": [
+      "FI1"
     ],
     "DK1": [
       "DK1"
     ],
-    "FI1": [
-      "FI1"
-    ],
-    "BE2": [
-      "BE2"
-    ],
     "PT1": [
       "PT1"
     ],
-    "IPTVEPG_RU": [
-      "IPTVEPG_RU"
+    "BE2": [
+      "BE2"
     ],
     "IPTVEPG_ES": [
       "IPTVEPG_ES"
@@ -1254,6 +1251,9 @@
     "USL_KZ": [
       "USL_KZ"
     ],
+    "IPTVEPG_RU": [
+      "IPTVEPG_RU"
+    ],
     "MENA": [
       "MENA"
     ],
@@ -1365,33 +1365,33 @@
     ]
   },
   "health": {
-    "path": "health.657c8a7cb9e3cda7.json.gz",
-    "sha256": "657c8a7cb9e3cda7c4a4bd0d3eee7750bcbca266f2806314bacdbcd3154fd998",
-    "bytes": 4086,
-    "decodedBytes": 27908,
+    "path": "health.02acd5aed173bb44.json.gz",
+    "sha256": "02acd5aed173bb44a7205f2d520d1a8b8d26e10ccf1534e45aeb37b5272c8156",
+    "bytes": 4165,
+    "decodedBytes": 28242,
     "encoding": "gzip"
   },
   "logos": {
-    "path": "logos.89123b2571a1cef2.json.gz",
-    "sha256": "89123b2571a1cef2653ac969f684dc56a7385c96699651217f2c51359cdc276e",
-    "bytes": 1851624,
-    "decodedBytes": 9972932,
+    "path": "logos.16af8f8f77b4f0b9.json.gz",
+    "sha256": "16af8f8f77b4f0b9f03ad78f38a6e3f8ebf5b75451769745b32793b4241425a7",
+    "bytes": 1854794,
+    "decodedBytes": 9992342,
     "encoding": "gzip"
   },
   "logoStats": {
     "curated": 201,
     "published": 180,
-    "assets": 36696,
-    "aliases": 70908,
+    "assets": 36761,
+    "aliases": 71050,
     "ccKeys": 2175,
-    "ccEntries": 5886,
-    "foldKeys": 14856,
-    "foldEntries": 15786,
+    "ccEntries": 5888,
+    "foldKeys": 14887,
+    "foldEntries": 15817,
     "foldPoisoned": 435,
-    "official": 30783,
-    "guideOfficial": 4559,
-    "tvLogos": 4881,
-    "ambiguous": 18,
+    "official": 30848,
+    "guideOfficial": 4563,
+    "tvLogos": 4882,
+    "ambiguous": 17,
     "officialUpgrades": 93,
     "failed": 1
   }
