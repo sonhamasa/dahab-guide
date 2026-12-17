@@ -1,19 +1,24 @@
 {
-  "publishedAt": "2026-12-17T09:01:38.266Z",
+  "publishedAt": "2026-12-17T13:11:47.425Z",
   "tv": {
-    "version": "1.3.357",
-    "versionCode": 405,
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.357/dahab-tv-1.3.357.apk",
-    "sha256": "20d924f616fd504f9ff678e719f3650cd371f70bfd6d3d83f707c2ba06cb46c4",
-    "notes": "Dubbing works on any PC: voices download once, on first use.\nThe dubbing voice is clearer and no longer sounds robotic.\nThe app now checks itself and tells you when something breaks."
+    "version": "1.3.358",
+    "versionCode": 406,
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.358/dahab-tv-1.3.358.apk",
+    "sha256": "1ac4663e9484f82bfbe7444cffb4577fa36cea300deffc279d2ca0f98ff6a390",
+    "notes": "Dubbing keeps one steady voice instead of switching accents and genders\nNew choice in AI Dubbing: Levantine or formal Arabic voice\nDubbing no longer goes silent on news channels"
   },
   "pc": {
-    "version": "1.3.357",
-    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.357/dahab-pc-setup-1.3.357.exe",
-    "sha256": "198d1f8e853003ffe42bb9d42d260639ecc8d080b3fa422e2caaa738bb132c0b",
-    "notes": "Dubbing works on any PC: voices download once, on first use.\nThe dubbing voice is clearer and no longer sounds robotic.\nThe app now checks itself and tells you when something breaks."
+    "version": "1.3.358",
+    "url": "https://github.com/sonhamasa/dahab-guide/releases/download/v1.3.358/dahab-pc-setup-1.3.358.exe",
+    "sha256": "ad4d00030b59abe1e5baed18fc7b3455a40745ee2620e5293f2dfc99aaef060a",
+    "notes": "Dubbing keeps one steady voice instead of switching accents and genders\nNew choice in AI Dubbing: Levantine or formal Arabic voice\nDubbing no longer goes silent on news channels"
   },
   "history": [
+    {
+      "version": "1.3.358",
+      "date": "2026-12-17",
+      "notes": "Dubbing keeps one steady voice instead of switching accents and genders\nNew choice in AI Dubbing: Levantine or formal Arabic voice\nDubbing no longer goes silent on news channels"
+    },
     {
       "version": "1.3.357",
       "date": "2026-12-17",
@@ -58,11 +63,6 @@
       "version": "1.3.349",
       "date": "2026-12-08",
       "notes": "TV: logos that failed to load at start are retried"
-    },
-    {
-      "version": "1.3.348",
-      "date": "2026-12-08",
-      "notes": "TV: channel logos come back when the provider's own logo is unavailable"
     }
   ]
 }
