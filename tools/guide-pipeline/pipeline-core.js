@@ -61,7 +61,7 @@ function parseXMLTV(buffer, nowMs, windowHours) {
   return result;
 }
 
-const PLACEHOLDER_TITLE_RE = /^(no data|no information|no programme|no program|no epg|no listings?|to be announced|tba|n\/a|جدول البرامج غير متاح|لا توجد بيانات)\.?$/i;
+const PLACEHOLDER_TITLE_RE = /^(no data|no information|no programme|no program|no epg|no listings?|(?:tv )?guide is not available|to be announced|tba|n\/a|جدول البرامج غير متاح|لا توجد بيانات)\.?$/i;
 
 function parseXMLTVText(xml, nowMs, windowHours, result) {
   const now = Number.isFinite(+nowMs) ? +nowMs : Date.now();
